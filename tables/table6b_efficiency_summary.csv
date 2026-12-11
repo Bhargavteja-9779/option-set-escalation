@@ -1,0 +1,2 @@
+backbone_params_total,backbone_params_nonembedding,bpdl_head_params,encode_throughput_batch64_per_s,peak_rss_mb,torch_threads,energy
+134515008,106203456,1707266,63.699459785808024,1854.51171875,2,not measured (no powercap interface on this VM)

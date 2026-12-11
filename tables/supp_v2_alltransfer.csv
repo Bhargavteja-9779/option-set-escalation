@@ -1,0 +1,17 @@
+Dataset,Signal,"Risk, K = 2 (fitted at N)","Coverage, K = 2 (fitted at N)","Risk, K = N (fitted at 4)","Coverage, K = N (fitted at 4)"
+CLINC150,Choice + TS,0.031,0.993,0.101,0.953
+CLINC150,Choice + K-aware TS,0.029,0.990,0.106,0.961
+CLINC150,Max logit,0.001,0.770,0.132,1.000
+CLINC150,Noul + Platt,0.001,0.773,0.132,1.000
+BANKING77,Choice + TS,0.004,0.995,0.089,0.927
+BANKING77,Choice + K-aware TS,0.003,0.993,0.091,0.931
+BANKING77,Max logit,0.000,0.757,0.127,1.000
+BANKING77,Noul + Platt,0.000,0.753,0.127,1.000
+HWU64,Choice + TS,0.004,0.988,0.124,0.959
+HWU64,Choice + K-aware TS,0.004,0.986,0.125,0.960
+HWU64,Max logit,0.001,0.715,0.147,1.000
+HWU64,Noul + Platt,0.001,0.715,0.147,1.000
+MetaTool,Choice + TS,0.003,0.993,0.151,0.882
+MetaTool,Choice + K-aware TS,0.002,0.991,0.158,0.898
+MetaTool,Max logit,0.000,0.421,0.211,1.000
+MetaTool,Noul + Platt,0.000,0.464,0.211,1.000

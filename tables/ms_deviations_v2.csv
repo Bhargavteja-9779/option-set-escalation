@@ -1,0 +1,14 @@
+Change,When,Reason,Affects
+"Validation split divided into half A (model selection, calibrators) and half B (thresholds); all models retrained",Revision (Dec 2026),Reviewers: calibration data had been reused for early stopping and hyperparameter selection,All results in the main text
+Feature standardisation with training statistics,Before main experiments,First training run did not learn (very large activations),All
+Pair-scorer width 256; 60 epochs with cosine schedule,Before main experiments,Compute; validation-only design study with a separate seed,All
+Baseline hyperparameter grids extended,Before main experiments,Selected values lay on the grid boundary,Baselines
+Ablations with 3 of 5 seeds,Before main experiments,Compute,Supplement S7 (indicative only)
+CLINC150 prior-matched and OOS-heavy test pools,Before main experiments,Separate decision-space shift from OOS-prior shift,RQ1
+MetaTool tool-selection dataset added,After first results,External validity,RQ1–RQ3 (exploratory for MetaTool)
+Noul-guard rule (H6),After first results,Pre-specified H1 not supported on the primary pool,Supplement S10
+"K-matched rules, Learn-then-Test, cost minimisation",After first results,Test whether standard remedies repair the failure,RQ2
+"Reviewer model and per-1,000 human-side quantities",Revision (Dec 2026),Editor and reviewers: human side of escalation,RQ3
+"Control analyses (difficulty, prior, retrieved shortlists)",After first results,Alternative explanations,Section 6.1
+Open-intent replication; RoBERTa and static-vector backbones,After first results,Generalisation,Table 8; Supplement S18–S19
+"Seed-level inference, two-stage bootstrap intervals, mixed model",Revision (Dec 2026),Reviewers: non-independent units in the original Wilcoxon tests,All inference

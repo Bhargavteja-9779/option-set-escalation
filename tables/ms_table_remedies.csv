@@ -1,0 +1,7 @@
+threshold rule (fitted at),Choice + TS: violated,Choice + TS: abstained,Choice + TS: max risk,Choice + TS: coverage,Noul + Platt: violated,Noul + Platt: abstained,Noul + Platt: max risk,Noul + Platt: coverage
+"Empirical, K = N",11/130,0,0.062,0.89–0.95,12/130,0,0.059,0.48–0.84
+"LTT, K = N",0/130,18,0.039,0.32–0.92,0/130,38,0.040,0.12–0.78
+"Empirical, K = 4",60/130,0,0.183,0.98–0.99,64/130,0,0.216,1.00–1.00
+"LTT, K = 4",42/130,0,0.148,0.96–0.99,64/130,0,0.216,1.00–1.00
+"Empirical, K-matched",33/130,0,0.062,0.91–0.97,33/130,0,0.063,0.88–0.97
+"LTT, K-matched",0/130,3,0.043,0.81–0.94,0/130,6,0.045,0.75–0.94

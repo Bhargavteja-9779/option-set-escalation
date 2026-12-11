@@ -1,0 +1,3 @@
+signal,mean risk at K = 2,2.5th percentile,97.5th percentile,max over 50 OOS samples
+Choice + TS,0.0309,0.03,0.0315,0.0316
+Noul + Platt,0.0006,0.0006,0.0008,0.0008

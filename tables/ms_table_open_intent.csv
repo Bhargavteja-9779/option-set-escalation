@@ -1,0 +1,5 @@
+dataset,known intents,test OOS rate,"risk K=2 (τ@N), Choice + TS","risk K=2 (τ@N), Noul + Platt","OOS AUROC K=2, Choice + TS","OOS AUROC K=2, Noul + Platt","risk K=2 (τ@N), LR head","risk K=2 (τ@N), DOC-style"
+BANKING77,75%,0.25,0.224 ± 0.004,0.005 ± 0.001,0.935,0.986,0.227,0.005
+BANKING77,50%,0.51,0.485 ± 0.014,0.035 ± 0.010,0.945,0.982,0.498,0.044
+HWU64,75%,0.23,0.207 ± 0.032,0.007 ± 0.001,0.930,0.984,0.206,0.007
+HWU64,50%,0.54,0.526 ± 0.082,0.056 ± 0.020,0.936,0.977,0.524,0.054

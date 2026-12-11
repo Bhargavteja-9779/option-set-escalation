@@ -1,0 +1,17 @@
+dataset,setting,signal,1,2,3
+banking77,"K=2, fitted at N",choice_ts,0.004,0.004,0.004
+banking77,"K=2, fitted at N",noul_platt,0.001,0.001,0.001
+banking77,"K=N, fitted at 4",choice_ts,0.092,0.089,0.089
+banking77,"K=N, fitted at 4",noul_platt,0.127,0.127,0.127
+clinc150,"K=2, fitted at N",choice_ts,0.03,0.03,0.03
+clinc150,"K=2, fitted at N",noul_platt,0.0,0.001,0.0
+clinc150,"K=N, fitted at 4",choice_ts,0.094,0.101,0.103
+clinc150,"K=N, fitted at 4",noul_platt,0.132,0.132,0.132
+hwu64,"K=2, fitted at N",choice_ts,0.003,0.003,0.005
+hwu64,"K=2, fitted at N",noul_platt,0.0,0.001,0.001
+hwu64,"K=N, fitted at 4",choice_ts,0.112,0.12,0.126
+hwu64,"K=N, fitted at 4",noul_platt,0.147,0.147,0.147
+metatool,"K=2, fitted at N",choice_ts,0.003,0.004,0.003
+metatool,"K=2, fitted at N",noul_platt,0.0,0.001,0.0
+metatool,"K=N, fitted at 4",choice_ts,0.138,0.158,0.146
+metatool,"K=N, fitted at 4",noul_platt,0.211,0.211,0.211

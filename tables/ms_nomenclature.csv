@@ -1,0 +1,18 @@
+Symbol / abbreviation,Meaning
+K,Decision-space size: number of options in a request
+N,Number of labels in a dataset (largest possible K)
+"x, o_k",Input (state) and the text of option k
+"s_k, t_k",Choice logit and Noul logit of the pair (x; o_k)
+"p_k, q_k",Choice probability (softmax over the option set) and Noul probability (per-option sigmoid)
+k*,Selected option (argmax of s over the option set)
+"τ, ε, δ",Acceptance threshold; target selective risk; allowed failure probability of a risk-control guarantee
+K_cal,Option-set size at which a threshold or calibrator is fitted
+BPDL,Bounded parallel decision layer (our open Jev-style implementation)
+OOS,Out-of-scope input: no option in the set is correct
+TS,Temperature scaling
+ECE,Expected calibration error (15 equal-width bins; top label)
+AURC,Area under the risk-coverage curve
+"Selective risk, coverage",Error rate among accepted decisions; fraction of decisions accepted
+LTT,Learn-then-Test: threshold selection with a finite-sample risk guarantee (Angelopoulos et al. 2025)
+K-matched,Threshold fitted on validation option sets of the same size as at deployment
+ρ,Cost ratio: cost of an accepted wrong decision divided by the cost of one escalation

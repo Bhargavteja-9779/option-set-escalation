@@ -1,0 +1,42 @@
+dataset,eps,comparison,mean_violation_other,mean_violation_noul_platt,max_risk_other,max_risk_noul_platt,n_pairs,wilcoxon_p,holm_p,test,metric
+clinc150,0.05,choice_ts vs noul_platt,0.0,0.0,0.0395506669787034,0.0233029381965552,30,1.0,1.0,"pre-registered H1/H2: downward transfer, prior-matched pool, risk violation",
+clinc150,0.05,choice_msp vs noul_platt,0.0,0.0,0.0421545667447306,0.0233029381965552,30,1.0,1.0,"pre-registered H1/H2: downward transfer, prior-matched pool, risk violation",
+clinc150,0.05,choice_kts vs noul_platt,0.0,0.0,0.0380997177798683,0.0233029381965552,30,1.0,1.0,"pre-registered H1/H2: downward transfer, prior-matched pool, risk violation",
+clinc150,0.05,maxlogit vs noul_platt,0.0,0.0,0.0230730223123732,0.0233029381965552,30,1.0,1.0,"pre-registered H1/H2: downward transfer, prior-matched pool, risk violation",
+clinc150,0.1,choice_ts vs noul_platt,0.0,0.0,0.0805717998700454,0.0566164906762525,30,1.0,1.0,"pre-registered H1/H2: downward transfer, prior-matched pool, risk violation",
+clinc150,0.1,choice_msp vs noul_platt,0.0,0.0,0.0787470089188601,0.0566164906762525,30,1.0,1.0,"pre-registered H1/H2: downward transfer, prior-matched pool, risk violation",
+clinc150,0.1,choice_kts vs noul_platt,0.0,0.0,0.0794098502929051,0.0566164906762525,30,1.0,1.0,"pre-registered H1/H2: downward transfer, prior-matched pool, risk violation",
+clinc150,0.1,maxlogit vs noul_platt,0.0,0.0,0.0578216046615867,0.0566164906762525,30,1.0,1.0,"pre-registered H1/H2: downward transfer, prior-matched pool, risk violation",
+banking77,0.05,choice_ts vs noul_platt,0.0,0.0,0.0374545454545454,0.0228471001757469,25,1.0,1.0,"pre-registered H1/H2: downward transfer, prior-matched pool, risk violation",
+banking77,0.05,choice_msp vs noul_platt,0.0,0.0,0.0341719864814119,0.0228471001757469,25,1.0,1.0,"pre-registered H1/H2: downward transfer, prior-matched pool, risk violation",
+banking77,0.05,choice_kts vs noul_platt,0.0,0.0,0.0365764447695683,0.0228471001757469,25,1.0,1.0,"pre-registered H1/H2: downward transfer, prior-matched pool, risk violation",
+banking77,0.05,maxlogit vs noul_platt,0.0,0.0,0.0227173438182612,0.0228471001757469,25,1.0,1.0,"pre-registered H1/H2: downward transfer, prior-matched pool, risk violation",
+banking77,0.1,choice_ts vs noul_platt,0.0,0.0,0.0776315789473684,0.0513092710544939,25,1.0,1.0,"pre-registered H1/H2: downward transfer, prior-matched pool, risk violation",
+banking77,0.1,choice_msp vs noul_platt,0.0,0.0,0.0753652058432935,0.0513092710544939,25,1.0,1.0,"pre-registered H1/H2: downward transfer, prior-matched pool, risk violation",
+banking77,0.1,choice_kts vs noul_platt,0.0,0.0,0.0758825470141867,0.0513092710544939,25,1.0,1.0,"pre-registered H1/H2: downward transfer, prior-matched pool, risk violation",
+banking77,0.1,maxlogit vs noul_platt,0.0,0.0,0.0495575221238938,0.0513092710544939,25,1.0,1.0,"pre-registered H1/H2: downward transfer, prior-matched pool, risk violation",
+hwu64,0.05,choice_ts vs noul_platt,0.0,0.0,0.0406285072951739,0.0256341789052069,25,1.0,1.0,"pre-registered H1/H2: downward transfer, prior-matched pool, risk violation",
+hwu64,0.05,choice_msp vs noul_platt,0.0,0.0,0.0359309379374708,0.0256341789052069,25,1.0,1.0,"pre-registered H1/H2: downward transfer, prior-matched pool, risk violation",
+hwu64,0.05,choice_kts vs noul_platt,0.0,0.0,0.038782412626832,0.0256341789052069,25,1.0,1.0,"pre-registered H1/H2: downward transfer, prior-matched pool, risk violation",
+hwu64,0.05,maxlogit vs noul_platt,0.0,0.0,0.025082341018495,0.0256341789052069,25,1.0,1.0,"pre-registered H1/H2: downward transfer, prior-matched pool, risk violation",
+hwu64,0.1,choice_ts vs noul_platt,0.0,0.0,0.0807453416149068,0.0558570782451379,25,1.0,1.0,"pre-registered H1/H2: downward transfer, prior-matched pool, risk violation",
+hwu64,0.1,choice_msp vs noul_platt,0.0,0.0,0.0730185146661119,0.0558570782451379,25,1.0,1.0,"pre-registered H1/H2: downward transfer, prior-matched pool, risk violation",
+hwu64,0.1,choice_kts vs noul_platt,0.0,0.0,0.0782192635739546,0.0558570782451379,25,1.0,1.0,"pre-registered H1/H2: downward transfer, prior-matched pool, risk violation",
+hwu64,0.1,maxlogit vs noul_platt,0.0,0.0,0.0551284867120579,0.0558570782451379,25,1.0,1.0,"pre-registered H1/H2: downward transfer, prior-matched pool, risk violation",
+metatool,0.05,choice_ts vs noul_platt,0.0,0.0,0.0393538913362701,0.0144600090375056,30,1.0,1.0,"pre-registered H1/H2: downward transfer, prior-matched pool, risk violation",
+metatool,0.05,choice_msp vs noul_platt,0.0,0.0,0.033291058972733,0.0144600090375056,30,1.0,1.0,"pre-registered H1/H2: downward transfer, prior-matched pool, risk violation",
+metatool,0.05,choice_kts vs noul_platt,0.0,0.0,0.0352279455298993,0.0144600090375056,30,1.0,1.0,"pre-registered H1/H2: downward transfer, prior-matched pool, risk violation",
+metatool,0.05,maxlogit vs noul_platt,0.0,0.0,0.0133070478068013,0.0144600090375056,30,1.0,1.0,"pre-registered H1/H2: downward transfer, prior-matched pool, risk violation",
+metatool,0.1,choice_ts vs noul_platt,0.0,0.0,0.0686327077747989,0.0305762446099568,30,1.0,1.0,"pre-registered H1/H2: downward transfer, prior-matched pool, risk violation",
+metatool,0.1,choice_msp vs noul_platt,0.0,0.0,0.060790273556231,0.0305762446099568,30,1.0,1.0,"pre-registered H1/H2: downward transfer, prior-matched pool, risk violation",
+metatool,0.1,choice_kts vs noul_platt,0.0,0.0,0.0629067245119305,0.0305762446099568,30,1.0,1.0,"pre-registered H1/H2: downward transfer, prior-matched pool, risk violation",
+metatool,0.1,maxlogit vs noul_platt,0.0,0.0,0.0289747399702823,0.0305762446099568,30,1.0,1.0,"pre-registered H1/H2: downward transfer, prior-matched pool, risk violation",
+clinc150,0.05,choice_ts vs noul_platt,0.9631756272401434,0.8348458781362006,0.0395506669787034,0.0233029381965552,30,1.862645149230957e-09,1.6763806343078613e-08,"downward, coverage",coverage
+clinc150,0.05,choice_ts vs noul_platt,0.014355046341183819,0.02566881720430103,0.0996449178872614,0.1225806451612903,25,8.857457687863547e-05,0.0003542983075145419,"upward (tau at K=4), risk violation",risk_violation
+clinc150,0.05,choice_ts vs noul_platt,0.0779274818751698,0.0,0.1704608550805108,0.0415113099676858,30,1.862645149230957e-09,1.6763806343078613e-08,"downward, OOS-heavy pool, risk violation",risk_violation
+banking77,0.05,choice_ts vs noul_platt,0.9473506493506494,0.713922077922078,0.0374545454545454,0.0228471001757469,25,5.960464477539063e-08,3.5762786865234375e-07,"downward, coverage",coverage
+banking77,0.05,choice_ts vs noul_platt,0.019740971569604606,0.030374214937384764,0.1175882744836775,0.1451298701298701,20,0.0009815397525216685,0.001964875030157086,"upward (tau at K=4), risk violation",risk_violation
+hwu64,0.05,choice_ts vs noul_platt,0.9486231155778895,0.7637386934673367,0.0406285072951739,0.0256341789052069,25,1.2279185361336645e-05,6.139592680668323e-05,"downward, coverage",coverage
+hwu64,0.05,choice_ts vs noul_platt,0.026287254068662058,0.034881909547738656,0.1262784387393028,0.1469346733668341,20,0.0006549583433856954,0.001964875030157086,"upward (tau at K=4), risk violation",risk_violation
+metatool,0.05,choice_ts vs noul_platt,0.9308323183110028,0.474307754770605,0.0393538913362701,0.0144600090375056,30,1.862645149230957e-09,1.6763806343078613e-08,"downward, coverage",coverage
+metatool,0.05,choice_ts vs noul_platt,0.029559263602021588,0.04856760048721069,0.1633455689564761,0.2158343483556638,25,0.0006549583433856954,0.001964875030157086,"upward (tau at K=4), risk violation",risk_violation

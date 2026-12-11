@@ -1,0 +1,19 @@
+Pool,Signal,Rule,K,Escalations,Model had it right,OOS share of escalations,Accepted errors,"End-to-end errors, r = 0","End-to-end errors, r = 0.5"
+Main,Choice + TS,Fitted at full set,K = 2,8,4,0.13,10.4,11.2,12.6
+Main,Choice + TS,Fitted at full set,K = N,250,131,0.03,34.8,59.9,107.0
+Main,Choice + TS,"LTT, K-matched",K = 2,1,1,0.14,13.4,13.5,13.8
+Main,Choice + TS,"LTT, K-matched",K = N,406,273,0.02,21.2,61.8,107.9
+Main,Choice + TS,"Cost-minimising, K-matched (ρ = 20)",K = 2,56,44,0.06,2.4,8.0,11.0
+Main,Choice + TS,"Cost-minimising, K-matched (ρ = 20)",K = N,479,331,0.02,7.0,54.8,104.5
+Main,Noul + Platt,Fitted at full set,K = 2,324,310,0.04,0.3,32.7,23.4
+Main,Noul + Platt,Fitted at full set,K = N,293,173,0.04,33.5,62.9,108.5
+Main,Noul + Platt,"LTT, K-matched",K = 2,1,0,0.15,13.8,13.8,14.0
+Main,Noul + Platt,"LTT, K-matched",K = N,457,322,0.02,19.6,65.3,109.7
+Main,Noul + Platt,"Cost-minimising, K-matched (ρ = 20)",K = 2,41,31,0.12,3.7,7.9,11.0
+Main,Noul + Platt,"Cost-minimising, K-matched (ρ = 20)",K = N,536,389,0.02,7.4,61.0,107.5
+OOS-heavy,Choice + TS,Fitted at full set,K = 2,27,2,0.90,159.5,162.2,173.7
+OOS-heavy,Choice + TS,"LTT, K-matched",K = 2,4,0,0.87,181.6,181.9,183.5
+OOS-heavy,Choice + TS,"Cost-minimising, K-matched (ρ = 20)",K = 2,230,76,0.66,31.5,54.4,119.8
+OOS-heavy,Noul + Platt,Fitted at full set,K = 2,346,162,0.53,0.5,35.2,110.1
+OOS-heavy,Noul + Platt,"LTT, K-matched",K = 2,3,0,1.00,182.2,182.5,183.8
+OOS-heavy,Noul + Platt,"Cost-minimising, K-matched (ρ = 20)",K = 2,209,30,0.85,5.9,26.8,105.9

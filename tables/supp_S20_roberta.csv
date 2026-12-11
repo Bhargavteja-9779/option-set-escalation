@@ -1,0 +1,9 @@
+dataset,pool,method,seeds,accuracy (K = N),"risk K=2 (τ@N), choice_ts","coverage K=2 (τ@N), choice_ts","risk K=N (τ@4), choice_ts","risk K=2 (τ@N), maxlogit","coverage K=2 (τ@N), maxlogit","risk K=N (τ@4), maxlogit","risk K=2 (τ@N), noul_platt","coverage K=2 (τ@N), noul_platt","risk K=N (τ@4), noul_platt"
+CLINC150,matched,BPDL (Jev-style),1,0.865,0.031,0.993,0.144,0.000,0.748,0.163,0.000,0.741,0.163
+CLINC150,matched,LR head,1,0.872,0.031,0.992,0.124,0.000,0.493,0.156,,,
+CLINC150,oos_heavy,BPDL (Jev-style),1,0.865,0.158,0.967,0.252,0.001,0.632,0.292,0.000,0.627,0.292
+CLINC150,oos_heavy,LR head,1,0.872,0.163,0.971,0.222,0.000,0.417,0.286,,,
+BANKING77,all,BPDL (Jev-style),5,0.826,0.003,0.989,0.130,0.000,0.578,0.174,0.000,0.584,0.174
+BANKING77,all,LR head,1,0.822,0.004,0.986,0.111,0.000,0.021,0.178,,,
+HWU64,all,BPDL (Jev-style),5,0.835,0.006,0.989,0.128,0.001,0.678,0.165,0.001,0.670,0.165
+HWU64,all,LR head,1,0.836,0.006,0.987,0.138,0.000,0.424,0.164,,,

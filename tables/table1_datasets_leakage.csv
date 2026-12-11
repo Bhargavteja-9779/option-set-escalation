@@ -1,0 +1,5 @@
+dataset,labels,train,val,test,OOS (train/val/test),test items duplicated in train (normalised),within-test duplicates
+CLINC150,150,15100,3100,5500,100/100/1000,19,1
+BANKING77,77,9002,1001,3080,0/0/0,23,4
+HWU64,65,17410,2488,4975,0/0/0,0,0
+MetaTool (tool selection),199,14365,2053,4105,0/0/0,0,0

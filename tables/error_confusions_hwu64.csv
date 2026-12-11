@@ -1,0 +1,16 @@
+dataset,gold,pred,count,option_text_cosine,token_jaccard
+hwu64,general quirky,qa factoid,18,0.857568085193634,0.0
+hwu64,qa factoid,general quirky,14,0.857568085193634,0.0
+hwu64,calendar query,calendar set,12,0.9644105434417725,0.3333333333333333
+hwu64,play radio,play music,11,0.9503019452095032,0.3333333333333333
+hwu64,play podcasts,play music,9,0.9659008979797363,0.3333333333333333
+hwu64,calendar query,general quirky,9,0.9195718169212341,0.0
+hwu64,play music,play radio,8,0.9503019452095032,0.3333333333333333
+hwu64,general quirky,qa definition,8,0.9299309849739075,0.0
+hwu64,music likeness,play music,8,0.958593487739563,0.3333333333333333
+hwu64,calendar remove,calendar set,7,0.901544988155365,0.3333333333333333
+hwu64,general quirky,news query,7,0.919590175151825,0.0
+hwu64,general quirky,weather query,7,0.9188661575317383,0.0
+hwu64,recommendation events,calendar query,7,0.7171587944030762,0.0
+hwu64,transport query,transport ticket,7,0.9251738786697388,0.3333333333333333
+hwu64,news query,general quirky,7,0.919590175151825,0.0

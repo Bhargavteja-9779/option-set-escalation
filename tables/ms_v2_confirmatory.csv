@@ -1,0 +1,5 @@
+Hypothesis,Dataset (pool),"Mean violation, Choice + TS","Mean violation, Noul + Platt",Difference [95% CI],t (4 df),Holm p,"Risk at K = 2, Choice / Noul",Seeds meeting the predicted pattern
+H1,CLINC150 (prior-matched),0.0000,0.0000,"0.0000 [0.0000, 0.0000]",–,– (no violations),0.031 / 0.001,0/5
+H1 (OOS-heavy pool),CLINC150 (OOS-heavy),0.0709,0.0000,"0.0709 [0.0633, 0.0785]",25.83,5.33e-05,0.164 / 0.001,5/5
+H2,BANKING77 (all),0.0000,0.0000,"0.0000 [0.0000, 0.0000]",–,– (no violations),0.004 / 0.000,0/5
+H2,HWU64 (all),0.0000,0.0000,"0.0000 [0.0000, 0.0000]",–,– (no violations),0.004 / 0.001,0/5

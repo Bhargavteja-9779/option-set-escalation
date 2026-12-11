@@ -1,0 +1,7 @@
+K,both_right,bpdl_only,gen_only,both_wrong,gen_unparseable,gen_said_none,gen_none_on_oos,n_oos
+2,100,100,0,0,30,0,0,0
+4,46,150,0,4,27,0,0,0
+8,32,160,0,8,22,0,0,0
+16,16,171,0,13,80,0,0,0
+32,9,169,0,22,76,0,0,0
+77,4,168,0,28,164,0,0,0

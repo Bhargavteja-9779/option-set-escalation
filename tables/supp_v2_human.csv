@@ -1,0 +1,33 @@
+pool,signal,rule,K,"accepted errors per 1,000","escalations per 1,000","needless escalations per 1,000",OOS among escalations,share of escalations the model had right,"end-to-end errors per 1,000 (h=0.9, r=0.0)","end-to-end errors per 1,000 (h=0.9, r=0.5)","end-to-end errors per 1,000 (h=0.97, r=0.0)","end-to-end errors per 1,000 (h=0.97, r=0.5)"
+main,Choice + TS,Fitted at full set,K = 2,10.4,8.0,4.4,0.135,0.536,11.2,12.6,10.6,12.3
+main,Choice + TS,Fitted at full set,K = N,34.8,250.1,130.9,0.034,0.515,59.9,107.0,42.3,98.2
+main,Choice + TS,Fitted at K = 4,K = 2,14.0,0.2,0.1,0.000,0.087,14.0,14.0,14.0,14.0
+main,Choice + TS,Fitted at K = 4,K = N,108.0,69.7,23.7,0.060,0.319,115.0,134.5,110.1,132.1
+main,Choice + TS,"LTT, K-matched",K = 2,13.4,1.2,0.6,0.143,0.373,13.5,13.8,13.4,13.7
+main,Choice + TS,"LTT, K-matched",K = N,21.2,406.3,273.4,0.021,0.608,61.8,107.9,33.4,93.7
+main,Choice + TS,"Cost-minimising, K-matched (ρ = 20)",K = 2,2.4,56.1,44.4,0.055,0.785,8.0,11.0,4.0,9.0
+main,Choice + TS,"Cost-minimising, K-matched (ρ = 20)",K = N,7.0,478.6,331.5,0.020,0.691,54.8,104.5,21.3,87.7
+main,Noul + Platt,Fitted at full set,K = 2,0.3,323.6,309.8,0.037,0.944,32.7,23.4,10.0,12.0
+main,Noul + Platt,Fitted at full set,K = N,33.5,293.5,172.9,0.036,0.570,62.9,108.5,42.3,98.2
+main,Noul + Platt,Fitted at K = 4,K = 2,13.1,1.5,0.6,0.239,0.431,13.3,13.7,13.2,13.6
+main,Noul + Platt,Fitted at K = 4,K = N,154.1,0.0,0.0,0.000,0.000,154.1,154.1,154.1,154.1
+main,Noul + Platt,"LTT, K-matched",K = 2,13.8,0.6,0.4,0.150,0.406,13.8,14.0,13.8,13.9
+main,Noul + Platt,"LTT, K-matched",K = N,19.6,456.9,322.4,0.024,0.654,65.3,109.7,33.3,93.7
+main,Noul + Platt,"Cost-minimising, K-matched (ρ = 20)",K = 2,3.7,41.3,31.0,0.115,0.799,7.9,11.0,5.0,9.5
+main,Noul + Platt,"Cost-minimising, K-matched (ρ = 20)",K = N,7.4,535.7,389.0,0.017,0.724,61.0,107.5,23.5,88.8
+oos_heavy,Choice + TS,Fitted at full set,K = 2,159.5,27.4,1.8,0.902,0.066,162.2,173.7,160.3,172.7
+oos_heavy,Choice + TS,Fitted at full set,K = N,75.2,261.5,71.0,0.507,0.266,101.4,183.6,83.1,174.4
+oos_heavy,Choice + TS,Fitted at K = 4,K = 2,185.1,0.0,0.0,0.000,0.000,185.1,185.1,185.1,185.1
+oos_heavy,Choice + TS,Fitted at K = 4,K = N,182.8,92.8,9.8,0.681,0.103,192.0,228.9,185.5,225.6
+oos_heavy,Choice + TS,"LTT, K-matched",K = 2,181.6,3.8,0.3,0.870,0.086,181.9,183.5,181.7,183.4
+oos_heavy,Choice + TS,"LTT, K-matched",K = N,36.3,576.2,346.8,0.359,0.476,93.9,179.8,53.6,159.7
+oos_heavy,Choice + TS,"Cost-minimising, K-matched (ρ = 20)",K = 2,31.5,229.8,76.1,0.659,0.326,54.4,119.8,38.3,111.7
+oos_heavy,Choice + TS,"Cost-minimising, K-matched (ρ = 20)",K = N,15.6,482.9,232.8,0.357,0.478,63.9,164.8,30.1,147.9
+oos_heavy,Noul + Platt,Fitted at full set,K = 2,0.5,346.1,161.5,0.530,0.461,35.2,110.1,10.9,98.0
+oos_heavy,Noul + Platt,Fitted at full set,K = N,56.5,296.3,87.0,0.525,0.287,86.1,175.9,65.4,165.6
+oos_heavy,Noul + Platt,Fitted at K = 4,K = 2,166.2,19.0,0.1,0.993,0.005,168.1,176.6,166.8,175.9
+oos_heavy,Noul + Platt,Fitted at K = 4,K = N,265.7,0.0,0.0,0.000,0.000,265.7,265.7,265.7,265.7
+oos_heavy,Noul + Platt,"LTT, K-matched",K = 2,182.2,2.9,0.0,1.000,0.000,182.5,183.8,182.3,183.7
+oos_heavy,Noul + Platt,"LTT, K-matched",K = N,29.3,498.5,262.0,0.397,0.441,79.1,172.4,44.2,155.0
+oos_heavy,Noul + Platt,"Cost-minimising, K-matched (ρ = 20)",K = 2,5.9,209.4,30.2,0.848,0.141,26.8,105.9,12.1,98.6
+oos_heavy,Noul + Platt,"Cost-minimising, K-matched (ρ = 20)",K = N,11.5,553.9,299.6,0.326,0.530,66.8,166.3,28.1,146.9

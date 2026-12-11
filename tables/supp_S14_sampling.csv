@@ -1,0 +1,21 @@
+dataset,pool,K (deploy),K_cal,signal,"risk, sampling seed 1","risk, sampling seed 2","risk, sampling seed 3"
+banking77,all,2,77,choice_ts,0.004,0.004,0.004
+banking77,all,2,77,noul_platt,0.001,0.000,0.001
+banking77,all,77,4,choice_ts,0.108,0.108,0.100
+banking77,all,77,4,noul_platt,0.134,0.134,0.134
+clinc150,matched,2,150,choice_ts,0.032,0.031,0.031
+clinc150,matched,2,150,noul_platt,0.000,0.000,0.001
+clinc150,matched,150,4,choice_ts,0.097,0.089,0.095
+clinc150,matched,150,4,noul_platt,0.121,0.121,0.121
+clinc150,oos_heavy,2,150,choice_ts,0.169,0.169,0.169
+clinc150,oos_heavy,2,150,noul_platt,0.001,0.001,0.001
+clinc150,oos_heavy,150,4,choice_ts,0.203,0.187,0.198
+clinc150,oos_heavy,150,4,noul_platt,0.257,0.257,0.257
+hwu64,all,2,65,choice_ts,0.004,0.004,0.005
+hwu64,all,2,65,noul_platt,0.000,0.001,0.001
+hwu64,all,65,4,choice_ts,0.110,0.116,0.114
+hwu64,all,65,4,noul_platt,0.138,0.138,0.138
+metatool,all,2,199,choice_ts,0.003,0.004,0.003
+metatool,all,2,199,noul_platt,0.000,0.001,0.000
+metatool,all,199,4,choice_ts,0.156,0.147,0.171
+metatool,all,199,4,noul_platt,0.205,0.205,0.205

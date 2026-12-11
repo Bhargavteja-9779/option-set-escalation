@@ -1,0 +1,16 @@
+dataset,gold,pred,count,option_text_cosine,token_jaccard
+clinc150,calendar,calendar update,7,0.9780369400978088,0.5
+clinc150,goodbye,thank you,6,0.9582650065422058,0.0
+clinc150,transactions,spending history,4,0.923444926738739,0.0
+clinc150,yes,greeting,4,0.8745702505111694,0.0
+clinc150,no,yes,4,0.9843798875808716,0.0
+clinc150,pto used,pto balance,4,0.9414985179901123,0.3333333333333333
+clinc150,todo list,todo list update,4,0.9543440341949463,0.6666666666666666
+clinc150,change volume,change speed,4,0.97434401512146,0.3333333333333333
+clinc150,smart home,weather,4,0.895950973033905,0.0
+clinc150,redeem rewards,rewards balance,4,0.9099493026733398,0.3333333333333333
+clinc150,recipe,ingredients list,4,0.8979998826980591,0.0
+clinc150,insurance change,new card,3,0.9138923287391663,0.0
+clinc150,what can i ask you,what are your hobbies,3,0.4750642776489258,0.125
+clinc150,maybe,yes,3,0.9821975231170654,0.0
+clinc150,restaurant suggestion,meal suggestion,3,0.7310789227485657,0.3333333333333333

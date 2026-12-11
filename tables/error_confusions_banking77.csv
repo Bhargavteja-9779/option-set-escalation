@@ -1,0 +1,16 @@
+dataset,gold,pred,count,option_text_cosine,token_jaccard
+banking77,fiat currency support,exchange via app,5,0.8763587474822998,0.0
+banking77,top up failed,top up reverted,5,0.93984055519104,0.5
+banking77,balance not updated after bank transfer,transfer timing,5,0.7456571459770203,0.14285714285714285
+banking77,topping up by card,transfer into account,4,0.8185432553291321,0.0
+banking77,compromised card,terminate account,4,0.9300522208213806,0.0
+banking77,declined cash withdrawal,wrong amount of cash received,4,0.8649691343307495,0.14285714285714285
+banking77,transfer fee charged,top up by bank transfer charge,4,0.7402365207672119,0.125
+banking77,wrong exchange rate for cash withdrawal,card payment wrong exchange rate,4,0.8316742777824402,0.375
+banking77,get disposable virtual card,getting virtual card,4,0.960049569606781,0.4
+banking77,verify my identity,why verify identity,4,0.9468936324119568,0.5
+banking77,card arrival,card delivery estimate,3,0.9713162183761597,0.25
+banking77,extra charge on statement,card payment fee charged,3,0.9040939211845398,0.0
+banking77,fiat currency support,country support,3,0.8915867209434509,0.25
+banking77,card delivery estimate,card arrival,3,0.9713162183761597,0.25
+banking77,automatic top up,top up limits,3,0.8881525993347168,0.5

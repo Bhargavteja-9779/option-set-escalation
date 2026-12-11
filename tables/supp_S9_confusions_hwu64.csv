@@ -1,0 +1,16 @@
+gold,pred,count,option_text_cosine,token_jaccard
+general quirky,qa factoid,18,0.858,0.00
+qa factoid,general quirky,14,0.858,0.00
+calendar query,calendar set,12,0.964,0.33
+play radio,play music,11,0.950,0.33
+play podcasts,play music,9,0.966,0.33
+calendar query,general quirky,9,0.920,0.00
+play music,play radio,8,0.950,0.33
+general quirky,qa definition,8,0.930,0.00
+music likeness,play music,8,0.959,0.33
+calendar remove,calendar set,7,0.902,0.33
+general quirky,news query,7,0.920,0.00
+general quirky,weather query,7,0.919,0.00
+recommendation events,calendar query,7,0.717,0.00
+transport query,transport ticket,7,0.925,0.33
+news query,general quirky,7,0.920,0.00

@@ -1,0 +1,19 @@
+rho,signal,comparison,units,mean difference,units cheaper,W,p,Holm p
+5,Choice + TS,cost@K vs ltt@K,20,-0.047,20,0,1.9e-06,3.4e-05
+5,Choice + TS,cost@K vs emp@N,20,-0.005,10,81,0.39,0.39
+5,Choice + TS,cost@K vs ltteps@K,20,-0.120,20,0,1.9e-06,3.4e-05
+5,Noul + Platt,cost@K vs ltt@K,20,-0.040,15,25,0.0017,0.0034
+5,Noul + Platt,cost@K vs emp@N,20,-0.146,20,0,1.9e-06,3.4e-05
+5,Noul + Platt,cost@K vs ltteps@K,20,-0.097,20,0,1.9e-06,3.4e-05
+20,Choice + TS,cost@K vs ltt@K,20,-0.320,20,0,1.9e-06,3.4e-05
+20,Choice + TS,cost@K vs emp@N,20,-0.213,20,0,1.9e-06,3.4e-05
+20,Choice + TS,cost@K vs ltteps@K,20,-0.320,20,0,1.9e-06,3.4e-05
+20,Noul + Platt,cost@K vs ltt@K,20,-0.260,20,0,1.9e-06,3.4e-05
+20,Noul + Platt,cost@K vs emp@N,20,-0.116,20,0,1.9e-06,3.4e-05
+20,Noul + Platt,cost@K vs ltteps@K,20,-0.260,20,0,1.9e-06,3.4e-05
+100,Choice + TS,cost@K vs ltt@K,20,-2.205,20,0,1.9e-06,3.4e-05
+100,Choice + TS,cost@K vs emp@N,20,-1.745,20,0,1.9e-06,3.4e-05
+100,Choice + TS,cost@K vs ltteps@K,20,-0.441,20,0,1.9e-06,3.4e-05
+100,Noul + Platt,cost@K vs ltt@K,20,-2.069,20,0,1.9e-06,3.4e-05
+100,Noul + Platt,cost@K vs emp@N,20,-0.595,20,0,1.9e-06,3.4e-05
+100,Noul + Platt,cost@K vs ltteps@K,20,-0.361,20,0,1.9e-06,3.4e-05

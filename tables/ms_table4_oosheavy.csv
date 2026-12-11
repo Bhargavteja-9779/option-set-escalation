@@ -1,0 +1,12 @@
+Model,Signal,risk K=2,risk K=8,risk K=150,OOS-AUROC K=2
+BPDL (Jev-style),Choice (raw),0.153 ± 0.003,0.117 ± 0.008,0.124 ± 0.009,0.875 ± 0.013
+BPDL (Jev-style),Choice + TS,0.167 ± 0.003,0.129 ± 0.005,0.110 ± 0.006,0.953 ± 0.005
+BPDL (Jev-style),Choice + K-aware TS,0.163 ± 0.002,0.116 ± 0.004,0.111 ± 0.006,0.953 ± 0.005
+BPDL (Jev-style),Max logit,0.001 ± 0.000,0.005 ± 0.001,0.092 ± 0.007,0.995 ± 0.000
+BPDL (Jev-style),Energy,0.001 ± 0.000,0.005 ± 0.001,0.091 ± 0.008,0.995 ± 0.000
+BPDL (Jev-style),Noul (raw),0.001 ± 0.000,0.005 ± 0.001,0.091 ± 0.006,0.995 ± 0.000
+BPDL (Jev-style),Noul + Platt,0.001 ± 0.000,0.005 ± 0.001,0.091 ± 0.006,0.995 ± 0.000
+LR head,Choice + TS,0.170,0.135,0.128,0.977
+LR head,Max logit,0.002,0.009,0.103,0.995
+One-vs-rest (DOC-style),Choice + TS,0.172,0.134,0.131,0.980
+One-vs-rest (DOC-style),Noul + Platt,0.001,0.007,0.104,0.996

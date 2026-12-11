@@ -1,0 +1,165 @@
+control,dataset,signal,fitted on,K,calibration accuracy,risk,coverage
+difficulty (deployed at K = N),banking77,Choice + TS,K=4 hard,N,0.968,0.105,0.961
+difficulty (deployed at K = N),banking77,Choice + TS,K=4 random,N,0.985,0.089,0.927
+difficulty (deployed at K = N),banking77,Choice + TS,K=8 hard,N,0.943,0.093,0.933
+difficulty (deployed at K = N),banking77,Choice + TS,K=N random,N,0.868,0.048,0.815
+difficulty (deployed at K = N),banking77,Noul + Platt,K=4 hard,N,0.968,0.127,1.000
+difficulty (deployed at K = N),banking77,Noul + Platt,K=4 random,N,0.985,0.127,1.000
+difficulty (deployed at K = N),banking77,Noul + Platt,K=8 hard,N,0.943,0.123,0.993
+difficulty (deployed at K = N),banking77,Noul + Platt,K=N random,N,0.868,0.051,0.791
+difficulty (deployed at K = N),clinc150,Choice + TS,K=4 hard,N,0.971,0.069,0.889
+difficulty (deployed at K = N),clinc150,Choice + TS,K=4 random,N,0.993,0.101,0.953
+difficulty (deployed at K = N),clinc150,Choice + TS,K=8 hard,N,0.960,0.064,0.877
+difficulty (deployed at K = N),clinc150,Choice + TS,K=N random,N,0.897,0.045,0.822
+difficulty (deployed at K = N),clinc150,Noul + Platt,K=4 hard,N,0.971,0.132,1.000
+difficulty (deployed at K = N),clinc150,Noul + Platt,K=4 random,N,0.993,0.132,1.000
+difficulty (deployed at K = N),clinc150,Noul + Platt,K=8 hard,N,0.960,0.131,1.000
+difficulty (deployed at K = N),clinc150,Noul + Platt,K=N random,N,0.897,0.047,0.803
+difficulty (deployed at K = N),hwu64,Choice + TS,K=4 hard,N,0.940,0.089,0.885
+difficulty (deployed at K = N),hwu64,Choice + TS,K=4 random,N,0.971,0.124,0.959
+difficulty (deployed at K = N),hwu64,Choice + TS,K=8 hard,N,0.916,0.063,0.819
+difficulty (deployed at K = N),hwu64,Choice + TS,K=N random,N,0.846,0.045,0.756
+difficulty (deployed at K = N),hwu64,Noul + Platt,K=4 hard,N,0.940,0.147,0.999
+difficulty (deployed at K = N),hwu64,Noul + Platt,K=4 random,N,0.971,0.147,1.000
+difficulty (deployed at K = N),hwu64,Noul + Platt,K=8 hard,N,0.916,0.110,0.927
+difficulty (deployed at K = N),hwu64,Noul + Platt,K=N random,N,0.846,0.046,0.748
+difficulty (deployed at K = N),metatool,Choice + TS,K=4 hard,N,0.931,0.090,0.738
+difficulty (deployed at K = N),metatool,Choice + TS,K=4 random,N,0.983,0.151,0.882
+difficulty (deployed at K = N),metatool,Choice + TS,K=8 hard,N,0.908,0.069,0.678
+difficulty (deployed at K = N),metatool,Choice + TS,K=N random,N,0.789,0.048,0.607
+difficulty (deployed at K = N),metatool,Noul + Platt,K=4 hard,N,0.931,0.191,0.958
+difficulty (deployed at K = N),metatool,Noul + Platt,K=4 random,N,0.983,0.211,1.000
+difficulty (deployed at K = N),metatool,Noul + Platt,K=8 hard,N,0.908,0.151,0.860
+difficulty (deployed at K = N),metatool,Noul + Platt,K=N random,N,0.789,0.044,0.484
+prior-matched calibration (CLINC150 OOS-heavy),clinc150,Choice + TS,"K=K, val OOS 0.18",2,,0.058,0.819
+prior-matched calibration (CLINC150 OOS-heavy),clinc150,Choice + TS,"K=K, val OOS 0.18",4,,0.048,0.811
+prior-matched calibration (CLINC150 OOS-heavy),clinc150,Choice + TS,"K=K, val OOS 0.18",8,,0.050,0.804
+prior-matched calibration (CLINC150 OOS-heavy),clinc150,Choice + TS,"K=K, val OOS 0.18",16,,0.053,0.798
+prior-matched calibration (CLINC150 OOS-heavy),clinc150,Choice + TS,"K=K, val OOS 0.18",32,,0.058,0.773
+prior-matched calibration (CLINC150 OOS-heavy),clinc150,Choice + TS,"K=K, val OOS 0.18",64,,0.052,0.701
+prior-matched calibration (CLINC150 OOS-heavy),clinc150,Choice + TS,"K=K, val OOS 0.18",150,,0.051,0.606
+prior-matched calibration (CLINC150 OOS-heavy),clinc150,Choice + TS,"K=N, val OOS 0.18",2,,0.135,0.935
+prior-matched calibration (CLINC150 OOS-heavy),clinc150,Choice + TS,"K=N, val OOS 0.18",4,,0.098,0.886
+prior-matched calibration (CLINC150 OOS-heavy),clinc150,Choice + TS,"K=N, val OOS 0.18",8,,0.071,0.840
+prior-matched calibration (CLINC150 OOS-heavy),clinc150,Choice + TS,"K=N, val OOS 0.18",16,,0.052,0.796
+prior-matched calibration (CLINC150 OOS-heavy),clinc150,Choice + TS,"K=N, val OOS 0.18",32,,0.052,0.758
+prior-matched calibration (CLINC150 OOS-heavy),clinc150,Choice + TS,"K=N, val OOS 0.18",64,,0.049,0.700
+prior-matched calibration (CLINC150 OOS-heavy),clinc150,Choice + TS,"K=N, val OOS 0.18",150,,0.051,0.606
+prior-matched calibration (CLINC150 OOS-heavy),clinc150,Noul + Platt,"K=K, val OOS 0.18",2,,0.046,0.849
+prior-matched calibration (CLINC150 OOS-heavy),clinc150,Noul + Platt,"K=K, val OOS 0.18",4,,0.055,0.852
+prior-matched calibration (CLINC150 OOS-heavy),clinc150,Noul + Platt,"K=K, val OOS 0.18",8,,0.052,0.839
+prior-matched calibration (CLINC150 OOS-heavy),clinc150,Noul + Platt,"K=K, val OOS 0.18",16,,0.051,0.821
+prior-matched calibration (CLINC150 OOS-heavy),clinc150,Noul + Platt,"K=K, val OOS 0.18",32,,0.070,0.817
+prior-matched calibration (CLINC150 OOS-heavy),clinc150,Noul + Platt,"K=K, val OOS 0.18",64,,0.055,0.732
+prior-matched calibration (CLINC150 OOS-heavy),clinc150,Noul + Platt,"K=K, val OOS 0.18",150,,0.048,0.599
+prior-matched calibration (CLINC150 OOS-heavy),clinc150,Noul + Platt,"K=N, val OOS 0.18",2,,0.001,0.572
+prior-matched calibration (CLINC150 OOS-heavy),clinc150,Noul + Platt,"K=N, val OOS 0.18",4,,0.001,0.572
+prior-matched calibration (CLINC150 OOS-heavy),clinc150,Noul + Platt,"K=N, val OOS 0.18",8,,0.003,0.573
+prior-matched calibration (CLINC150 OOS-heavy),clinc150,Noul + Platt,"K=N, val OOS 0.18",16,,0.003,0.573
+prior-matched calibration (CLINC150 OOS-heavy),clinc150,Noul + Platt,"K=N, val OOS 0.18",32,,0.011,0.577
+prior-matched calibration (CLINC150 OOS-heavy),clinc150,Noul + Platt,"K=N, val OOS 0.18",64,,0.021,0.583
+prior-matched calibration (CLINC150 OOS-heavy),clinc150,Noul + Platt,"K=N, val OOS 0.18",150,,0.048,0.599
+retrieved shortlists,banking77,Choice + TS,K-matched retrieved,2,,0.051,0.870
+retrieved shortlists,banking77,Choice + TS,K-matched retrieved,4,,0.047,0.835
+retrieved shortlists,banking77,Choice + TS,K-matched retrieved,8,,0.048,0.820
+retrieved shortlists,banking77,Choice + TS,K-matched retrieved,16,,0.046,0.809
+retrieved shortlists,banking77,Choice + TS,K-matched retrieved,32,,0.048,0.812
+retrieved shortlists,banking77,Choice + TS,K-matched retrieved,77,,0.048,0.815
+retrieved shortlists,banking77,Choice + TS,K=N random,2,,0.073,0.941
+retrieved shortlists,banking77,Choice + TS,K=N random,4,,0.060,0.889
+retrieved shortlists,banking77,Choice + TS,K=N random,8,,0.059,0.859
+retrieved shortlists,banking77,Choice + TS,K=N random,16,,0.055,0.839
+retrieved shortlists,banking77,Choice + TS,K=N random,32,,0.052,0.825
+retrieved shortlists,banking77,Choice + TS,K=N random,77,,0.048,0.815
+retrieved shortlists,banking77,Noul + Platt,K-matched retrieved,2,,0.053,0.860
+retrieved shortlists,banking77,Noul + Platt,K-matched retrieved,4,,0.051,0.814
+retrieved shortlists,banking77,Noul + Platt,K-matched retrieved,8,,0.055,0.818
+retrieved shortlists,banking77,Noul + Platt,K-matched retrieved,16,,0.051,0.792
+retrieved shortlists,banking77,Noul + Platt,K-matched retrieved,32,,0.051,0.791
+retrieved shortlists,banking77,Noul + Platt,K-matched retrieved,77,,0.051,0.791
+retrieved shortlists,banking77,Noul + Platt,K=N random,2,,0.040,0.777
+retrieved shortlists,banking77,Noul + Platt,K=N random,4,,0.045,0.785
+retrieved shortlists,banking77,Noul + Platt,K=N random,8,,0.049,0.789
+retrieved shortlists,banking77,Noul + Platt,K=N random,16,,0.051,0.790
+retrieved shortlists,banking77,Noul + Platt,K=N random,32,,0.051,0.791
+retrieved shortlists,banking77,Noul + Platt,K=N random,77,,0.051,0.791
+retrieved shortlists,clinc150,Choice + TS,K-matched retrieved,2,,0.044,0.778
+retrieved shortlists,clinc150,Choice + TS,K-matched retrieved,4,,0.047,0.832
+retrieved shortlists,clinc150,Choice + TS,K-matched retrieved,8,,0.047,0.834
+retrieved shortlists,clinc150,Choice + TS,K-matched retrieved,16,,0.048,0.831
+retrieved shortlists,clinc150,Choice + TS,K-matched retrieved,32,,0.047,0.826
+retrieved shortlists,clinc150,Choice + TS,K-matched retrieved,64,,0.045,0.821
+retrieved shortlists,clinc150,Choice + TS,K-matched retrieved,150,,0.045,0.822
+retrieved shortlists,clinc150,Choice + TS,K=N random,2,,0.081,0.947
+retrieved shortlists,clinc150,Choice + TS,K=N random,4,,0.071,0.913
+retrieved shortlists,clinc150,Choice + TS,K=N random,8,,0.064,0.890
+retrieved shortlists,clinc150,Choice + TS,K=N random,16,,0.058,0.869
+retrieved shortlists,clinc150,Choice + TS,K=N random,32,,0.055,0.853
+retrieved shortlists,clinc150,Choice + TS,K=N random,64,,0.050,0.838
+retrieved shortlists,clinc150,Choice + TS,K=N random,150,,0.045,0.822
+retrieved shortlists,clinc150,Noul + Platt,K-matched retrieved,2,,0.054,0.900
+retrieved shortlists,clinc150,Noul + Platt,K-matched retrieved,4,,0.049,0.863
+retrieved shortlists,clinc150,Noul + Platt,K-matched retrieved,8,,0.049,0.839
+retrieved shortlists,clinc150,Noul + Platt,K-matched retrieved,16,,0.048,0.825
+retrieved shortlists,clinc150,Noul + Platt,K-matched retrieved,32,,0.048,0.815
+retrieved shortlists,clinc150,Noul + Platt,K-matched retrieved,64,,0.048,0.811
+retrieved shortlists,clinc150,Noul + Platt,K-matched retrieved,150,,0.047,0.803
+retrieved shortlists,clinc150,Noul + Platt,K=N random,2,,0.032,0.787
+retrieved shortlists,clinc150,Noul + Platt,K=N random,4,,0.037,0.794
+retrieved shortlists,clinc150,Noul + Platt,K=N random,8,,0.040,0.797
+retrieved shortlists,clinc150,Noul + Platt,K=N random,16,,0.042,0.799
+retrieved shortlists,clinc150,Noul + Platt,K=N random,32,,0.045,0.802
+retrieved shortlists,clinc150,Noul + Platt,K=N random,64,,0.046,0.802
+retrieved shortlists,clinc150,Noul + Platt,K=N random,150,,0.047,0.803
+retrieved shortlists,hwu64,Choice + TS,K-matched retrieved,2,,0.046,0.753
+retrieved shortlists,hwu64,Choice + TS,K-matched retrieved,4,,0.039,0.735
+retrieved shortlists,hwu64,Choice + TS,K-matched retrieved,8,,0.045,0.757
+retrieved shortlists,hwu64,Choice + TS,K-matched retrieved,16,,0.044,0.753
+retrieved shortlists,hwu64,Choice + TS,K-matched retrieved,32,,0.045,0.755
+retrieved shortlists,hwu64,Choice + TS,K-matched retrieved,65,,0.045,0.756
+retrieved shortlists,hwu64,Choice + TS,K=N random,2,,0.080,0.904
+retrieved shortlists,hwu64,Choice + TS,K=N random,4,,0.065,0.838
+retrieved shortlists,hwu64,Choice + TS,K=N random,8,,0.057,0.801
+retrieved shortlists,hwu64,Choice + TS,K=N random,16,,0.051,0.778
+retrieved shortlists,hwu64,Choice + TS,K=N random,32,,0.047,0.764
+retrieved shortlists,hwu64,Choice + TS,K=N random,65,,0.045,0.756
+retrieved shortlists,hwu64,Noul + Platt,K-matched retrieved,2,,0.048,0.795
+retrieved shortlists,hwu64,Noul + Platt,K-matched retrieved,4,,0.047,0.763
+retrieved shortlists,hwu64,Noul + Platt,K-matched retrieved,8,,0.046,0.756
+retrieved shortlists,hwu64,Noul + Platt,K-matched retrieved,16,,0.046,0.750
+retrieved shortlists,hwu64,Noul + Platt,K-matched retrieved,32,,0.046,0.750
+retrieved shortlists,hwu64,Noul + Platt,K-matched retrieved,65,,0.046,0.748
+retrieved shortlists,hwu64,Noul + Platt,K=N random,2,,0.035,0.735
+retrieved shortlists,hwu64,Noul + Platt,K=N random,4,,0.040,0.743
+retrieved shortlists,hwu64,Noul + Platt,K=N random,8,,0.043,0.746
+retrieved shortlists,hwu64,Noul + Platt,K=N random,16,,0.045,0.747
+retrieved shortlists,hwu64,Noul + Platt,K=N random,32,,0.045,0.747
+retrieved shortlists,hwu64,Noul + Platt,K=N random,65,,0.046,0.748
+retrieved shortlists,metatool,Choice + TS,K-matched retrieved,2,,0.055,0.459
+retrieved shortlists,metatool,Choice + TS,K-matched retrieved,4,,0.053,0.591
+retrieved shortlists,metatool,Choice + TS,K-matched retrieved,8,,0.048,0.597
+retrieved shortlists,metatool,Choice + TS,K-matched retrieved,16,,0.045,0.602
+retrieved shortlists,metatool,Choice + TS,K-matched retrieved,32,,0.046,0.605
+retrieved shortlists,metatool,Choice + TS,K-matched retrieved,64,,0.045,0.599
+retrieved shortlists,metatool,Choice + TS,K-matched retrieved,199,,0.048,0.607
+retrieved shortlists,metatool,Choice + TS,K=N random,2,,0.124,0.854
+retrieved shortlists,metatool,Choice + TS,K=N random,4,,0.099,0.780
+retrieved shortlists,metatool,Choice + TS,K=N random,8,,0.081,0.725
+retrieved shortlists,metatool,Choice + TS,K=N random,16,,0.069,0.688
+retrieved shortlists,metatool,Choice + TS,K=N random,32,,0.059,0.656
+retrieved shortlists,metatool,Choice + TS,K=N random,64,,0.054,0.633
+retrieved shortlists,metatool,Choice + TS,K=N random,199,,0.048,0.607
+retrieved shortlists,metatool,Noul + Platt,K-matched retrieved,2,,0.041,0.494
+retrieved shortlists,metatool,Noul + Platt,K-matched retrieved,4,,0.044,0.499
+retrieved shortlists,metatool,Noul + Platt,K-matched retrieved,8,,0.043,0.487
+retrieved shortlists,metatool,Noul + Platt,K-matched retrieved,16,,0.042,0.483
+retrieved shortlists,metatool,Noul + Platt,K-matched retrieved,32,,0.043,0.483
+retrieved shortlists,metatool,Noul + Platt,K-matched retrieved,64,,0.043,0.483
+retrieved shortlists,metatool,Noul + Platt,K-matched retrieved,199,,0.044,0.484
+retrieved shortlists,metatool,Noul + Platt,K=N random,2,,0.037,0.477
+retrieved shortlists,metatool,Noul + Platt,K=N random,4,,0.040,0.480
+retrieved shortlists,metatool,Noul + Platt,K=N random,8,,0.041,0.482
+retrieved shortlists,metatool,Noul + Platt,K=N random,16,,0.042,0.483
+retrieved shortlists,metatool,Noul + Platt,K=N random,32,,0.043,0.483
+retrieved shortlists,metatool,Noul + Platt,K=N random,64,,0.043,0.483
+retrieved shortlists,metatool,Noul + Platt,K=N random,199,,0.044,0.484

@@ -1,0 +1,97 @@
+rho,signal,rule,scenario,cost
+5,Choice + TS,emp@N,homogeneous,0.19812770459824638
+5,Choice + TS,emp@N,OOS errors x3,0.243222824532076
+5,Choice + TS,emp@N,escalation congestion,0.20054822463128555
+5,Choice + TS,emp@N,both,0.24564334456511513
+5,Choice + TS,ltt@K,homogeneous,0.2409020491157232
+5,Choice + TS,ltt@K,OOS errors x3,0.2973784759147306
+5,Choice + TS,ltt@K,escalation congestion,0.28962913365357656
+5,Choice + TS,ltt@K,both,0.346105560452584
+5,Choice + TS,ltteps@K,homogeneous,0.3136129503443685
+5,Choice + TS,ltteps@K,OOS errors x3,0.39932014637414515
+5,Choice + TS,ltteps@K,escalation congestion,0.3136129503443685
+5,Choice + TS,ltteps@K,both,0.39932014637414515
+5,Choice + TS,cost@K,homogeneous,0.192075870116907
+5,Choice + TS,cost@K,OOS errors x3,0.2150535376107035
+5,Choice + TS,cost@K,escalation congestion,0.1947158170481851
+5,Choice + TS,cost@K,both,0.21769348454198162
+5,Noul + Platt,emp@N,homogeneous,0.3652011569255448
+5,Noul + Platt,emp@N,OOS errors x3,0.36849313376590864
+5,Noul + Platt,emp@N,escalation congestion,0.4227540347913911
+5,Noul + Platt,emp@N,both,0.42604601163175515
+5,Noul + Platt,ltt@K,homogeneous,0.2591575428494109
+5,Noul + Platt,ltt@K,OOS errors x3,0.30627085964014705
+5,Noul + Platt,ltt@K,escalation congestion,0.3267618198957779
+5,Noul + Platt,ltt@K,both,0.37387513668651406
+5,Noul + Platt,ltteps@K,homogeneous,0.3146816184201734
+5,Noul + Platt,ltteps@K,OOS errors x3,0.4008850923655828
+5,Noul + Platt,ltteps@K,escalation congestion,0.3146816184201734
+5,Noul + Platt,ltteps@K,both,0.4008850923655828
+5,Noul + Platt,cost@K,homogeneous,0.2157323486269883
+5,Noul + Platt,cost@K,OOS errors x3,0.227808444574052
+5,Noul + Platt,cost@K,escalation congestion,0.21941095142469044
+5,Noul + Platt,cost@K,both,0.23148704737175413
+20,Choice + TS,emp@N,homogeneous,0.5264647843752573
+20,Choice + TS,emp@N,OOS errors x3,0.7068452641105757
+20,Choice + TS,emp@N,escalation congestion,0.5288853044082965
+20,Choice + TS,emp@N,both,0.7092657841436149
+20,Choice + TS,ltt@K,homogeneous,0.6357538904791957
+20,Choice + TS,ltt@K,OOS errors x3,0.8616595976752255
+20,Choice + TS,ltt@K,escalation congestion,0.6844809750170491
+20,Choice + TS,ltt@K,both,0.9103866822130788
+20,Choice + TS,ltteps@K,homogeneous,0.6357538904791957
+20,Choice + TS,ltteps@K,OOS errors x3,0.8616595976752255
+20,Choice + TS,ltteps@K,escalation congestion,0.6844809750170491
+20,Choice + TS,ltteps@K,both,0.9103866822130788
+20,Choice + TS,cost@K,homogeneous,0.31058432361647426
+20,Choice + TS,cost@K,OOS errors x3,0.3466471854857877
+20,Choice + TS,cost@K,escalation congestion,0.3403547218218047
+20,Choice + TS,cost@K,both,0.37641758369111816
+20,Noul + Platt,emp@N,homogeneous,0.500634368727543
+20,Noul + Platt,emp@N,OOS errors x3,0.5138022760889989
+20,Noul + Platt,emp@N,escalation congestion,0.5581872465933895
+20,Noul + Platt,emp@N,both,0.5713551539548453
+20,Noul + Platt,ltt@K,homogeneous,0.6471110579288264
+20,Noul + Platt,ltt@K,OOS errors x3,0.8355643250917709
+20,Noul + Platt,ltt@K,escalation congestion,0.7147153349751936
+20,Noul + Platt,ltt@K,both,0.9031686021381382
+20,Noul + Platt,ltteps@K,homogeneous,0.6471110579288264
+20,Noul + Platt,ltteps@K,OOS errors x3,0.8355643250917709
+20,Noul + Platt,ltteps@K,escalation congestion,0.7147153349751936
+20,Noul + Platt,ltteps@K,both,0.9031686021381382
+20,Noul + Platt,cost@K,homogeneous,0.38290255505544674
+20,Noul + Platt,cost@K,OOS errors x3,0.39474705464188176
+20,Noul + Platt,cost@K,escalation congestion,0.4352076141485607
+20,Noul + Platt,cost@K,both,0.44705211373499576
+100,Choice + TS,emp@N,homogeneous,2.2775958765193156
+100,Choice + TS,emp@N,OOS errors x3,3.179498275195908
+100,Choice + TS,emp@N,escalation congestion,2.280016396552355
+100,Choice + TS,emp@N,both,3.1819187952289476
+100,Choice + TS,ltt@K,homogeneous,2.741630377751049
+100,Choice + TS,ltt@K,OOS errors x3,3.871158913731198
+100,Choice + TS,ltt@K,escalation congestion,2.7903574622889025
+100,Choice + TS,ltt@K,both,3.9198859982690513
+100,Choice + TS,ltteps@K,homogeneous,0.9565868771252699
+100,Choice + TS,ltteps@K,OOS errors x3,1.0164710789449556
+100,Choice + TS,ltteps@K,escalation congestion,2.015561236099629
+100,Choice + TS,ltteps@K,both,2.0754454379193152
+100,Choice + TS,cost@K,homogeneous,0.5152595694823949
+100,Choice + TS,cost@K,OOS errors x3,0.5840767737834701
+100,Choice + TS,cost@K,escalation congestion,0.6289672342043368
+100,Choice + TS,cost@K,both,0.697784438505412
+100,Noul + Platt,emp@N,homogeneous,1.222944831671534
+100,Noul + Platt,emp@N,OOS errors x3,1.2887843684788127
+100,Noul + Platt,emp@N,escalation congestion,1.2804977095373802
+100,Noul + Platt,emp@N,both,1.346337246344659
+100,Noul + Platt,ltt@K,homogeneous,2.7161964716857097
+100,Noul + Platt,ltt@K,OOS errors x3,3.658462807500433
+100,Noul + Platt,ltt@K,escalation congestion,2.7838007487320766
+100,Noul + Platt,ltt@K,both,3.7260670845467994
+100,Noul + Platt,ltteps@K,homogeneous,1.0
+100,Noul + Platt,ltteps@K,OOS errors x3,1.0
+100,Noul + Platt,ltteps@K,escalation congestion,2.1666666666666674
+100,Noul + Platt,ltteps@K,both,2.1666666666666674
+100,Noul + Platt,cost@K,homogeneous,0.6364594001068499
+100,Noul + Platt,cost@K,OOS errors x3,0.6533328492383635
+100,Noul + Platt,cost@K,escalation congestion,0.8262203989198375
+100,Noul + Platt,cost@K,both,0.843093848051351

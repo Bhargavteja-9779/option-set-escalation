@@ -1,0 +1,9 @@
+Priority,Recommendation,Evidence,Monitoring indicator
+1,Index escalation thresholds by option-set size K; never reuse a threshold fitted on smaller option sets for larger ones,"D, E",Realised risk per K band
+2,"Calibrate on production-like option sets: same sizes, same way of producing options (sampled, curated or retrieved), same out-of-scope rate","C, E",Out-of-scope rate per K band; share of shortlists without a correct option
+3,"When requests may match none of the options, add a per-option (Noul-type) check or guard to normalised confidence","C (OOS-heavy), E",Accepted out-of-scope requests (from audits or user reports)
+4,Fit each threshold with risk control (when an error rate must be guaranteed) or cost minimisation (when costs are known) on data untouched by training,E,"Escalations per 1,000 requests; cells where the rule escalates everything"
+5,Expect review volume to change when workflows change the number of options; plan reviewer capacity per K band,"D, E",Escalations per reviewer-hour; share of escalations the system had right
+6,Tell reviewers why a case was escalated and show out-of-scope candidates without a pre-selected suggestion,E (reviewer model),"Reviewer agreement with suggestions, by escalation reason"
+7,"Re-calibrate when the out-of-scope rate, option sources or input quality drift; no tested rule was robust to such shifts","D, E",Drift in out-of-scope rate and realised risk
+8,Do not treat low calibration error across K as evidence that thresholds transfer,D,"Risk at each K, not only calibration error"

@@ -1,0 +1,27 @@
+dataset,condition,method,accuracy (full K),"risk K=2, Choice+TS","risk K=2, Noul+Platt","risk full K, Choice+TS","risk full K, Noul+Platt"
+banking77,char10,bpdl,0.399,0.071,0.002,0.251,0.174
+banking77,char10,feat_lr,0.464,0.050,–,0.126,–
+banking77,char10,mlp,0.460,0.050,–,0.125,–
+banking77,char5,bpdl,0.629,0.027,0.002,0.120,0.098
+banking77,char5,feat_lr,0.690,0.014,–,0.077,–
+banking77,char5,mlp,0.681,0.017,–,0.078,–
+banking77,drop25,bpdl,0.631,0.026,0.001,0.113,0.123
+banking77,drop25,feat_lr,0.672,0.023,–,0.114,–
+banking77,drop25,mlp,0.664,0.023,–,0.102,–
+banking77,train10,bpdl,0.531,0.013,0.000,0.052,0.161
+banking77,train10,mlp,0.669,0.004,–,0.059,–
+banking77,train30,bpdl,0.767,0.006,0.000,0.049,0.044
+banking77,train30,mlp,0.838,0.003,–,0.043,–
+clinc150,char10,bpdl,0.456,0.100,0.002,0.252,0.194
+clinc150,char10,feat_lr,0.467,0.098,–,0.237,–
+clinc150,char10,mlp,0.515,0.083,–,0.212,–
+clinc150,char5,bpdl,0.677,0.057,0.001,0.138,0.117
+clinc150,char5,feat_lr,0.690,0.048,–,0.123,–
+clinc150,char5,mlp,0.725,0.047,–,0.118,–
+clinc150,drop25,bpdl,0.672,0.058,0.002,0.147,0.156
+clinc150,drop25,feat_lr,0.702,0.056,–,0.168,–
+clinc150,drop25,mlp,0.687,0.058,–,0.164,–
+clinc150,train10,bpdl,0.634,0.031,0.000,0.050,0.050
+clinc150,train10,mlp,0.789,0.015,–,0.051,–
+clinc150,train30,bpdl,0.816,0.029,0.001,0.053,0.050
+clinc150,train30,mlp,0.882,0.025,–,0.055,–

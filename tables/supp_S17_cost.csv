@@ -1,0 +1,41 @@
+pool,signal,threshold rule,"cost, ρ = 2","cost, ρ = 5","cost, ρ = 10","cost, ρ = 20","cost, ρ = 50","cost, ρ = 100"
+main (4 datasets),Choice + TS,"Empirical, K = N",0.126,0.197,0.316,0.553,1.265,2.451
+main (4 datasets),Choice + TS,"Empirical, K = 4",0.119,0.277,0.541,1.069,2.652,5.292
+main (4 datasets),Choice + TS,"LTT, K = N",0.278,0.311,0.366,0.475,0.804,1.352
+main (4 datasets),Choice + TS,"Empirical, K-matched",0.123,0.227,0.402,0.750,1.795,3.537
+main (4 datasets),Choice + TS,"LTT, K-matched",0.157,0.219,0.321,0.525,1.138,2.158
+main (4 datasets),Choice + TS,"Empirical, ε = 1/ρ, K-matched",0.124,0.307,0.535,0.750,0.906,0.946
+main (4 datasets),Choice + TS,"LTT, ε = 1/ρ, K = N",0.124,0.295,0.373,0.475,0.807,1.000
+main (4 datasets),Choice + TS,"LTT, ε = 1/ρ, K-matched",0.124,0.299,0.457,0.525,0.542,0.772
+main (4 datasets),Choice + TS,"Cost-minimising, K = N",0.116,0.188,0.246,0.325,0.438,0.559
+main (4 datasets),Choice + TS,"Cost-minimising, K-matched",0.116,0.184,0.239,0.303,0.404,0.502
+main (4 datasets),Noul + Platt,"Empirical, K = N",0.319,0.348,0.397,0.495,0.788,1.276
+main (4 datasets),Noul + Platt,"Empirical, K = 4",0.124,0.309,0.618,1.235,3.087,6.173
+main (4 datasets),Noul + Platt,"LTT, K = N",0.559,0.570,0.588,0.625,0.735,0.920
+main (4 datasets),Noul + Platt,"Empirical, K-matched",0.135,0.238,0.409,0.752,1.779,3.491
+main (4 datasets),Noul + Platt,"LTT, K-matched",0.198,0.257,0.355,0.551,1.138,2.117
+main (4 datasets),Noul + Platt,"Empirical, ε = 1/ρ, K-matched",0.124,0.307,0.539,0.752,0.916,1.014
+main (4 datasets),Noul + Platt,"LTT, ε = 1/ρ, K = N",0.130,0.286,0.400,0.625,0.899,1.000
+main (4 datasets),Noul + Platt,"LTT, ε = 1/ρ, K-matched",0.124,0.300,0.465,0.551,0.669,0.839
+main (4 datasets),Noul + Platt,"Cost-minimising, K = N",0.177,0.355,0.453,0.531,0.685,0.764
+main (4 datasets),Noul + Platt,"Cost-minimising, K-matched",0.118,0.208,0.285,0.372,0.494,0.605
+CLINC150 OOS-heavy,Choice + TS,"Empirical, K = N",0.339,0.687,1.266,2.424,5.899,11.690
+CLINC150 OOS-heavy,Choice + TS,"Empirical, K = 4",0.391,0.933,1.837,3.644,9.065,18.099
+CLINC150 OOS-heavy,Choice + TS,"LTT, K = N",0.320,0.560,0.960,1.761,4.163,8.167
+CLINC150 OOS-heavy,Choice + TS,"Empirical, K-matched",0.377,0.856,1.656,3.254,8.050,16.043
+CLINC150 OOS-heavy,Choice + TS,"LTT, K-matched",0.341,0.674,1.229,2.339,5.668,11.218
+CLINC150 OOS-heavy,Choice + TS,"Empirical, ε = 1/ρ, K-matched",0.415,1.035,2.030,3.254,3.809,3.840
+CLINC150 OOS-heavy,Choice + TS,"LTT, ε = 1/ρ, K = N",0.417,1.042,1.620,1.761,1.449,1.000
+CLINC150 OOS-heavy,Choice + TS,"LTT, ε = 1/ρ, K-matched",0.416,1.037,1.904,2.339,1.770,1.214
+CLINC150 OOS-heavy,Choice + TS,"Cost-minimising, K = N",0.358,0.559,0.754,1.072,1.635,2.463
+CLINC150 OOS-heavy,Choice + TS,"Cost-minimising, K-matched",0.328,0.438,0.539,0.711,0.877,1.097
+CLINC150 OOS-heavy,Noul + Platt,"Empirical, K = N",0.317,0.370,0.459,0.636,1.167,2.052
+CLINC150 OOS-heavy,Noul + Platt,"Empirical, K = 4",0.411,1.016,2.026,4.045,10.103,20.200
+CLINC150 OOS-heavy,Noul + Platt,"LTT, K = N",0.360,0.392,0.446,0.554,0.878,1.417
+CLINC150 OOS-heavy,Noul + Platt,"Empirical, K-matched",0.370,0.825,1.585,3.104,7.660,15.255
+CLINC150 OOS-heavy,Noul + Platt,"LTT, K-matched",0.326,0.612,1.088,2.040,4.896,9.657
+CLINC150 OOS-heavy,Noul + Platt,"Empirical, ε = 1/ρ, K-matched",0.414,1.030,2.000,3.104,3.042,2.858
+CLINC150 OOS-heavy,Noul + Platt,"LTT, ε = 1/ρ, K = N",0.329,0.673,0.538,0.554,0.832,1.000
+CLINC150 OOS-heavy,Noul + Platt,"LTT, ε = 1/ρ, K-matched",0.415,1.034,1.860,2.040,1.292,0.848
+CLINC150 OOS-heavy,Noul + Platt,"Cost-minimising, K = N",0.293,0.386,0.471,0.532,0.703,0.780
+CLINC150 OOS-heavy,Noul + Platt,"Cost-minimising, K-matched",0.288,0.361,0.420,0.495,0.589,0.704

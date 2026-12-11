@@ -1,0 +1,16 @@
+gold,pred,count,option_text_cosine,token_jaccard
+TripAdviceTool,TripTool,24,0.762,0.00
+ResearchFinder,ResearchHelper,17,0.133,0.00
+ResearchHelper,ResearchFinder,16,0.133,0.00
+TripTool,TripAdviceTool,13,0.762,0.00
+create qr code,qreator,10,0.532,0.00
+HouseRentingTool,HousePurchasingTool,9,0.794,0.00
+HousePurchasingTool,HouseRentingTool,8,0.794,0.00
+ProductSearch,ShoppingAssistant,7,0.467,0.00
+SEOTool,website performance insights,7,0.275,0.00
+FinanceTool,ExchangeTool,6,0.287,0.00
+keywordexplorer,SEOTool,6,0.499,0.00
+ProductSearch,Review,5,0.372,0.00
+StrologyTool,Horoscopes by Inner Self,5,0.219,0.00
+stellarexplorer,NASATool,5,0.650,0.00
+NASATool,stellarexplorer,5,0.650,0.00

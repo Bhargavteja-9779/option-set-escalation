@@ -1,0 +1,12 @@
+Symbol / abbreviation,Meaning
+K,Number of options in a request (option-set size); N = all labels of a dataset
+Choice p,"Probability of the selected option, normalised across the K offered options"
+Noul q,Independent per-option probability that the option is correct
+"τ, ε",Acceptance threshold; target selective risk (0.05)
+"Selective risk, coverage",Error rate among accepted decisions; share of decisions accepted
+K_cal,Option-set size at which a threshold is fitted
+K-matched,Threshold fitted on calibration option sets of the deployment size
+OOS,Out-of-scope request: no offered option is correct
+"TS, Platt",Temperature scaling (Choice); Platt scaling (Noul)
+LTT,Learn-then-Test: threshold selection with a finite-sample risk guarantee
+ρ,Cost of an accepted error divided by the cost of one escalation

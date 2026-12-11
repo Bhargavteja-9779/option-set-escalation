@@ -1,0 +1,11 @@
+Setting,Upward (Choice + TS),Small-K OOS (Choice / per-option),Source
+"BPDL, CLINC150",0.101,0.164 / 0.001,R
+"BPDL, BANKING77",0.089,–,R
+"BPDL, HWU64",0.124,–,R
+"BPDL, MetaTool",0.151,–,R
+Linear head (CLINC150),0.098,0.166 / 0.002,R
+One-vs-rest head (CLINC150),0.112 (per-option),– / 0.001,R
+TF-IDF logistic regression (CLINC150),0.080,0.144 / 0.001,R
+Static word vectors (CLINC150),0.113,–,O
+RoBERTa-base encoder (3 datasets),0.128–0.174,0.158 / 0.000,O
+"Open-intent protocol (BANKING77, HWU64)",0.288–0.589,0.207–0.526 / 0.005–0.056,O

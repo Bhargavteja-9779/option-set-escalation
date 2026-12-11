@@ -1,0 +1,16 @@
+gold,pred,count,option_text_cosine,token_jaccard
+fiat currency support,exchange via app,5,0.876,0.00
+top up failed,top up reverted,5,0.940,0.50
+balance not updated after bank transfer,transfer timing,5,0.746,0.14
+topping up by card,transfer into account,4,0.819,0.00
+compromised card,terminate account,4,0.930,0.00
+declined cash withdrawal,wrong amount of cash received,4,0.865,0.14
+transfer fee charged,top up by bank transfer charge,4,0.740,0.12
+wrong exchange rate for cash withdrawal,card payment wrong exchange rate,4,0.832,0.38
+get disposable virtual card,getting virtual card,4,0.960,0.40
+verify my identity,why verify identity,4,0.947,0.50
+card arrival,card delivery estimate,3,0.971,0.25
+extra charge on statement,card payment fee charged,3,0.904,0.00
+fiat currency support,country support,3,0.892,0.25
+card delivery estimate,card arrival,3,0.971,0.25
+automatic top up,top up limits,3,0.888,0.50

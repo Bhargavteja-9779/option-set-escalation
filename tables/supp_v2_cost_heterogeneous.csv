@@ -1,0 +1,97 @@
+rho,signal,rule,scenario,cost
+5,Choice + TS,emp@N,homogeneous,0.198
+5,Choice + TS,emp@N,OOS errors x3,0.243
+5,Choice + TS,emp@N,escalation congestion,0.201
+5,Choice + TS,emp@N,both,0.246
+5,Choice + TS,ltt@K,homogeneous,0.241
+5,Choice + TS,ltt@K,OOS errors x3,0.297
+5,Choice + TS,ltt@K,escalation congestion,0.290
+5,Choice + TS,ltt@K,both,0.346
+5,Choice + TS,ltteps@K,homogeneous,0.314
+5,Choice + TS,ltteps@K,OOS errors x3,0.399
+5,Choice + TS,ltteps@K,escalation congestion,0.314
+5,Choice + TS,ltteps@K,both,0.399
+5,Choice + TS,cost@K,homogeneous,0.192
+5,Choice + TS,cost@K,OOS errors x3,0.215
+5,Choice + TS,cost@K,escalation congestion,0.195
+5,Choice + TS,cost@K,both,0.218
+5,Noul + Platt,emp@N,homogeneous,0.365
+5,Noul + Platt,emp@N,OOS errors x3,0.368
+5,Noul + Platt,emp@N,escalation congestion,0.423
+5,Noul + Platt,emp@N,both,0.426
+5,Noul + Platt,ltt@K,homogeneous,0.259
+5,Noul + Platt,ltt@K,OOS errors x3,0.306
+5,Noul + Platt,ltt@K,escalation congestion,0.327
+5,Noul + Platt,ltt@K,both,0.374
+5,Noul + Platt,ltteps@K,homogeneous,0.315
+5,Noul + Platt,ltteps@K,OOS errors x3,0.401
+5,Noul + Platt,ltteps@K,escalation congestion,0.315
+5,Noul + Platt,ltteps@K,both,0.401
+5,Noul + Platt,cost@K,homogeneous,0.216
+5,Noul + Platt,cost@K,OOS errors x3,0.228
+5,Noul + Platt,cost@K,escalation congestion,0.219
+5,Noul + Platt,cost@K,both,0.231
+20,Choice + TS,emp@N,homogeneous,0.526
+20,Choice + TS,emp@N,OOS errors x3,0.707
+20,Choice + TS,emp@N,escalation congestion,0.529
+20,Choice + TS,emp@N,both,0.709
+20,Choice + TS,ltt@K,homogeneous,0.636
+20,Choice + TS,ltt@K,OOS errors x3,0.862
+20,Choice + TS,ltt@K,escalation congestion,0.684
+20,Choice + TS,ltt@K,both,0.910
+20,Choice + TS,ltteps@K,homogeneous,0.636
+20,Choice + TS,ltteps@K,OOS errors x3,0.862
+20,Choice + TS,ltteps@K,escalation congestion,0.684
+20,Choice + TS,ltteps@K,both,0.910
+20,Choice + TS,cost@K,homogeneous,0.311
+20,Choice + TS,cost@K,OOS errors x3,0.347
+20,Choice + TS,cost@K,escalation congestion,0.340
+20,Choice + TS,cost@K,both,0.376
+20,Noul + Platt,emp@N,homogeneous,0.501
+20,Noul + Platt,emp@N,OOS errors x3,0.514
+20,Noul + Platt,emp@N,escalation congestion,0.558
+20,Noul + Platt,emp@N,both,0.571
+20,Noul + Platt,ltt@K,homogeneous,0.647
+20,Noul + Platt,ltt@K,OOS errors x3,0.836
+20,Noul + Platt,ltt@K,escalation congestion,0.715
+20,Noul + Platt,ltt@K,both,0.903
+20,Noul + Platt,ltteps@K,homogeneous,0.647
+20,Noul + Platt,ltteps@K,OOS errors x3,0.836
+20,Noul + Platt,ltteps@K,escalation congestion,0.715
+20,Noul + Platt,ltteps@K,both,0.903
+20,Noul + Platt,cost@K,homogeneous,0.383
+20,Noul + Platt,cost@K,OOS errors x3,0.395
+20,Noul + Platt,cost@K,escalation congestion,0.435
+20,Noul + Platt,cost@K,both,0.447
+100,Choice + TS,emp@N,homogeneous,2.278
+100,Choice + TS,emp@N,OOS errors x3,3.179
+100,Choice + TS,emp@N,escalation congestion,2.280
+100,Choice + TS,emp@N,both,3.182
+100,Choice + TS,ltt@K,homogeneous,2.742
+100,Choice + TS,ltt@K,OOS errors x3,3.871
+100,Choice + TS,ltt@K,escalation congestion,2.790
+100,Choice + TS,ltt@K,both,3.920
+100,Choice + TS,ltteps@K,homogeneous,0.957
+100,Choice + TS,ltteps@K,OOS errors x3,1.016
+100,Choice + TS,ltteps@K,escalation congestion,2.016
+100,Choice + TS,ltteps@K,both,2.075
+100,Choice + TS,cost@K,homogeneous,0.515
+100,Choice + TS,cost@K,OOS errors x3,0.584
+100,Choice + TS,cost@K,escalation congestion,0.629
+100,Choice + TS,cost@K,both,0.698
+100,Noul + Platt,emp@N,homogeneous,1.223
+100,Noul + Platt,emp@N,OOS errors x3,1.289
+100,Noul + Platt,emp@N,escalation congestion,1.280
+100,Noul + Platt,emp@N,both,1.346
+100,Noul + Platt,ltt@K,homogeneous,2.716
+100,Noul + Platt,ltt@K,OOS errors x3,3.658
+100,Noul + Platt,ltt@K,escalation congestion,2.784
+100,Noul + Platt,ltt@K,both,3.726
+100,Noul + Platt,ltteps@K,homogeneous,1.000
+100,Noul + Platt,ltteps@K,OOS errors x3,1.000
+100,Noul + Platt,ltteps@K,escalation congestion,2.167
+100,Noul + Platt,ltteps@K,both,2.167
+100,Noul + Platt,cost@K,homogeneous,0.636
+100,Noul + Platt,cost@K,OOS errors x3,0.653
+100,Noul + Platt,cost@K,escalation congestion,0.826
+100,Noul + Platt,cost@K,both,0.843

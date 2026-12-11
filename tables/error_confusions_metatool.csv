@@ -1,0 +1,16 @@
+dataset,gold,pred,count,option_text_cosine,token_jaccard
+metatool,TripAdviceTool,TripTool,24,0.7616599202156067,0.0
+metatool,ResearchFinder,ResearchHelper,17,0.13279014825820923,0.0
+metatool,ResearchHelper,ResearchFinder,16,0.13279014825820923,0.0
+metatool,TripTool,TripAdviceTool,13,0.7616599202156067,0.0
+metatool,create qr code,qreator,10,0.5315802693367004,0.0
+metatool,HouseRentingTool,HousePurchasingTool,9,0.7938829064369202,0.0
+metatool,HousePurchasingTool,HouseRentingTool,8,0.7938829064369202,0.0
+metatool,ProductSearch,ShoppingAssistant,7,0.4668736755847931,0.0
+metatool,SEOTool,website performance insights,7,0.2752726376056671,0.0
+metatool,FinanceTool,ExchangeTool,6,0.28653764724731445,0.0
+metatool,keywordexplorer,SEOTool,6,0.4988885819911957,0.0
+metatool,ProductSearch,Review,5,0.37242591381073,0.0
+metatool,StrologyTool,Horoscopes by Inner Self,5,0.21897271275520325,0.0
+metatool,stellarexplorer,NASATool,5,0.6503924131393433,0.0
+metatool,NASATool,stellarexplorer,5,0.6503924131393433,0.0

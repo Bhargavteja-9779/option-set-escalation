@@ -1,0 +1,26 @@
+dataset,eps,test,signal vs Noul+Platt,mean (first signal),mean (Noul+Platt),n_pairs,wilcoxon_p,holm_p
+clinc150,0.05,"PR: down, violation",choice_ts,0.000,0.000,30,1,1
+clinc150,0.05,"PR: down, violation",choice_msp,0.000,0.000,30,1,1
+clinc150,0.05,"PR: down, violation",choice_kts,0.000,0.000,30,1,1
+clinc150,0.05,"PR: down, violation",maxlogit,0.000,0.000,30,1,1
+banking77,0.05,"PR: down, violation",choice_ts,0.000,0.000,25,1,1
+banking77,0.05,"PR: down, violation",choice_msp,0.000,0.000,25,1,1
+banking77,0.05,"PR: down, violation",choice_kts,0.000,0.000,25,1,1
+banking77,0.05,"PR: down, violation",maxlogit,0.000,0.000,25,1,1
+hwu64,0.05,"PR: down, violation",choice_ts,0.000,0.000,25,1,1
+hwu64,0.05,"PR: down, violation",choice_msp,0.000,0.000,25,1,1
+hwu64,0.05,"PR: down, violation",choice_kts,0.000,0.000,25,1,1
+hwu64,0.05,"PR: down, violation",maxlogit,0.000,0.000,25,1,1
+metatool,0.05,"PR: down, violation",choice_ts,0.000,0.000,30,1,1
+metatool,0.05,"PR: down, violation",choice_msp,0.000,0.000,30,1,1
+metatool,0.05,"PR: down, violation",choice_kts,0.000,0.000,30,1,1
+metatool,0.05,"PR: down, violation",maxlogit,0.000,0.000,30,1,1
+clinc150,0.05,"PH: down, coverage",choice_ts,0.963,0.835,30,1.9e-09,1.7e-08
+clinc150,0.05,"PH: up, violation",choice_ts,0.014,0.026,25,8.9e-05,0.00035
+clinc150,0.05,"PH: down OOS-heavy, violation",choice_ts,0.078,0.000,30,1.9e-09,1.7e-08
+banking77,0.05,"PH: down, coverage",choice_ts,0.947,0.714,25,6e-08,3.6e-07
+banking77,0.05,"PH: up, violation",choice_ts,0.020,0.030,20,0.00098,0.002
+hwu64,0.05,"PH: down, coverage",choice_ts,0.949,0.764,25,1.2e-05,6.1e-05
+hwu64,0.05,"PH: up, violation",choice_ts,0.026,0.035,20,0.00065,0.002
+metatool,0.05,"PH: down, coverage",choice_ts,0.931,0.474,30,1.9e-09,1.7e-08
+metatool,0.05,"PH: up, violation",choice_ts,0.030,0.049,25,0.00065,0.002
