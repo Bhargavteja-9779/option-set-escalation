@@ -1,0 +1,1122 @@
+{
+  "clinc150": {
+    "n_errors_seed11": 410,
+    "error_rate_seed11": 0.09111111111111111,
+    "mean_option_cosine_confused_pairs": 0.8950231671333313,
+    "mean_option_cosine_random_pairs": 0.8666463494300842,
+    "top_confusions": [
+      {
+        "dataset": "clinc150",
+        "gold": "calendar",
+        "pred": "calendar update",
+        "count": 7,
+        "option_text_cosine": 0.9780369400978088,
+        "token_jaccard": 0.5
+      },
+      {
+        "dataset": "clinc150",
+        "gold": "goodbye",
+        "pred": "thank you",
+        "count": 6,
+        "option_text_cosine": 0.9582650065422058,
+        "token_jaccard": 0.0
+      },
+      {
+        "dataset": "clinc150",
+        "gold": "transactions",
+        "pred": "spending history",
+        "count": 4,
+        "option_text_cosine": 0.923444926738739,
+        "token_jaccard": 0.0
+      },
+      {
+        "dataset": "clinc150",
+        "gold": "yes",
+        "pred": "greeting",
+        "count": 4,
+        "option_text_cosine": 0.8745702505111694,
+        "token_jaccard": 0.0
+      },
+      {
+        "dataset": "clinc150",
+        "gold": "no",
+        "pred": "yes",
+        "count": 4,
+        "option_text_cosine": 0.9843798875808716,
+        "token_jaccard": 0.0
+      },
+      {
+        "dataset": "clinc150",
+        "gold": "pto used",
+        "pred": "pto balance",
+        "count": 4,
+        "option_text_cosine": 0.9414985179901123,
+        "token_jaccard": 0.3333333333333333
+      },
+      {
+        "dataset": "clinc150",
+        "gold": "todo list",
+        "pred": "todo list update",
+        "count": 4,
+        "option_text_cosine": 0.9543440341949463,
+        "token_jaccard": 0.6666666666666666
+      },
+      {
+        "dataset": "clinc150",
+        "gold": "change volume",
+        "pred": "change speed",
+        "count": 4,
+        "option_text_cosine": 0.97434401512146,
+        "token_jaccard": 0.3333333333333333
+      },
+      {
+        "dataset": "clinc150",
+        "gold": "smart home",
+        "pred": "weather",
+        "count": 4,
+        "option_text_cosine": 0.895950973033905,
+        "token_jaccard": 0.0
+      },
+      {
+        "dataset": "clinc150",
+        "gold": "redeem rewards",
+        "pred": "rewards balance",
+        "count": 4,
+        "option_text_cosine": 0.9099493026733398,
+        "token_jaccard": 0.3333333333333333
+      },
+      {
+        "dataset": "clinc150",
+        "gold": "recipe",
+        "pred": "ingredients list",
+        "count": 4,
+        "option_text_cosine": 0.8979998826980591,
+        "token_jaccard": 0.0
+      },
+      {
+        "dataset": "clinc150",
+        "gold": "insurance change",
+        "pred": "new card",
+        "count": 3,
+        "option_text_cosine": 0.9138923287391663,
+        "token_jaccard": 0.0
+      },
+      {
+        "dataset": "clinc150",
+        "gold": "what can i ask you",
+        "pred": "what are your hobbies",
+        "count": 3,
+        "option_text_cosine": 0.4750642776489258,
+        "token_jaccard": 0.125
+      },
+      {
+        "dataset": "clinc150",
+        "gold": "maybe",
+        "pred": "yes",
+        "count": 3,
+        "option_text_cosine": 0.9821975231170654,
+        "token_jaccard": 0.0
+      },
+      {
+        "dataset": "clinc150",
+        "gold": "restaurant suggestion",
+        "pred": "meal suggestion",
+        "count": 3,
+        "option_text_cosine": 0.7310789227485657,
+        "token_jaccard": 0.3333333333333333
+      }
+    ],
+    "hardest_labels": [
+      {
+        "dataset": "clinc150",
+        "label": "calendar",
+        "acc_mean_over_seeds": 0.62,
+        "n": 30
+      },
+      {
+        "dataset": "clinc150",
+        "label": "distance",
+        "acc_mean_over_seeds": 0.7266666666666667,
+        "n": 30
+      },
+      {
+        "dataset": "clinc150",
+        "label": "restaurant suggestion",
+        "acc_mean_over_seeds": 0.7333333333333332,
+        "n": 30
+      },
+      {
+        "dataset": "clinc150",
+        "label": "yes",
+        "acc_mean_over_seeds": 0.7333333333333333,
+        "n": 30
+      },
+      {
+        "dataset": "clinc150",
+        "label": "change volume",
+        "acc_mean_over_seeds": 0.7400000000000001,
+        "n": 30
+      },
+      {
+        "dataset": "clinc150",
+        "label": "goodbye",
+        "acc_mean_over_seeds": 0.7533333333333333,
+        "n": 30
+      },
+      {
+        "dataset": "clinc150",
+        "label": "order",
+        "acc_mean_over_seeds": 0.7599999999999999,
+        "n": 30
+      },
+      {
+        "dataset": "clinc150",
+        "label": "bill balance",
+        "acc_mean_over_seeds": 0.76,
+        "n": 30
+      },
+      {
+        "dataset": "clinc150",
+        "label": "transactions",
+        "acc_mean_over_seeds": 0.7666666666666665,
+        "n": 30
+      },
+      {
+        "dataset": "clinc150",
+        "label": "redeem rewards",
+        "acc_mean_over_seeds": 0.7733333333333333,
+        "n": 30
+      }
+    ],
+    "oos_high_noul_examples_K2": [
+      {
+        "text": "please read me the last text message i received",
+        "selected_option": "text",
+        "noul": 0.9998544454574585,
+        "choice_conf": 1.0
+      },
+      {
+        "text": "what's the newspaper today",
+        "selected_option": "date",
+        "noul": 0.99777752161026,
+        "choice_conf": 1.0
+      },
+      {
+        "text": "what are popular lifestyle magazines",
+        "selected_option": "restaurant reviews",
+        "noul": 0.9350505471229553,
+        "choice_conf": 1.0
+      },
+      {
+        "text": "what was the original name of jesus in egyptian myth",
+        "selected_option": "definition",
+        "noul": 0.9296600222587585,
+        "choice_conf": 1.0
+      },
+      {
+        "text": "make a chart of the different types of whales",
+        "selected_option": "fun fact",
+        "noul": 0.8768602609634399,
+        "choice_conf": 1.0
+      },
+      {
+        "text": "what's the best make-up to cover a black eye",
+        "selected_option": "change language",
+        "noul": 0.721876859664917,
+        "choice_conf": 0.9999459981918335
+      },
+      {
+        "text": "i'd like to hire someone to wash my car",
+        "selected_option": "schedule maintenance",
+        "noul": 0.620627760887146,
+        "choice_conf": 1.0
+      },
+      {
+        "text": "when does napa close",
+        "selected_option": "timezone",
+        "noul": 0.6091397404670715,
+        "choice_conf": 1.0
+      }
+    ],
+    "oos_confidence_vs_K": [
+      {
+        "K": 2,
+        "mean_choice_conf_oos": 0.9554288387298584,
+        "frac_oos_choice_conf_ge_0.9": 0.86,
+        "mean_noul_prob_oos": 0.009525662288069725,
+        "frac_oos_noul_ge_0.9": 0.004,
+        "theoretical_floor_choice": 0.5
+      },
+      {
+        "K": 150,
+        "mean_choice_conf_oos": 0.8282913565635681,
+        "frac_oos_choice_conf_ge_0.9": 0.525,
+        "mean_noul_prob_oos": 0.6010993719100952,
+        "frac_oos_noul_ge_0.9": 0.4,
+        "theoretical_floor_choice": 0.006666666666666667
+      }
+    ],
+    "llm_vs_bpdl": [
+      {
+        "K": 2,
+        "both_right": 91,
+        "bpdl_only": 104,
+        "gen_only": 0,
+        "both_wrong": 1,
+        "gen_unparseable": 33,
+        "gen_said_none": 0,
+        "gen_none_on_oos": 0,
+        "n_oos": 4
+      },
+      {
+        "K": 4,
+        "both_right": 57,
+        "bpdl_only": 138,
+        "gen_only": 0,
+        "both_wrong": 1,
+        "gen_unparseable": 22,
+        "gen_said_none": 0,
+        "gen_none_on_oos": 0,
+        "n_oos": 4
+      },
+      {
+        "K": 8,
+        "both_right": 33,
+        "bpdl_only": 159,
+        "gen_only": 2,
+        "both_wrong": 2,
+        "gen_unparseable": 21,
+        "gen_said_none": 0,
+        "gen_none_on_oos": 0,
+        "n_oos": 4
+      },
+      {
+        "K": 16,
+        "both_right": 22,
+        "bpdl_only": 168,
+        "gen_only": 0,
+        "both_wrong": 6,
+        "gen_unparseable": 59,
+        "gen_said_none": 0,
+        "gen_none_on_oos": 0,
+        "n_oos": 4
+      },
+      {
+        "K": 32,
+        "both_right": 13,
+        "bpdl_only": 173,
+        "gen_only": 0,
+        "both_wrong": 10,
+        "gen_unparseable": 44,
+        "gen_said_none": 0,
+        "gen_none_on_oos": 0,
+        "n_oos": 4
+      },
+      {
+        "K": 64,
+        "both_right": 13,
+        "bpdl_only": 175,
+        "gen_only": 1,
+        "both_wrong": 7,
+        "gen_unparseable": 47,
+        "gen_said_none": 0,
+        "gen_none_on_oos": 0,
+        "n_oos": 4
+      },
+      {
+        "K": 150,
+        "both_right": 22,
+        "bpdl_only": 161,
+        "gen_only": 0,
+        "both_wrong": 13,
+        "gen_unparseable": 151,
+        "gen_said_none": 0,
+        "gen_none_on_oos": 0,
+        "n_oos": 4
+      }
+    ],
+    "examples_gen_right_bpdl_wrong": [
+      {
+        "K": 8,
+        "text": "where can i find measurement conversions",
+        "gold": "measurement conversion",
+        "bpdl": "balance"
+      },
+      {
+        "K": 8,
+        "text": "i think i owe about 100 left on my bills, am i forgetting anything",
+        "gold": "bill balance",
+        "bpdl": "international fees"
+      },
+      {
+        "K": 64,
+        "text": "where can i find measurement conversions",
+        "gold": "measurement conversion",
+        "bpdl": "weather"
+      }
+    ],
+    "examples_bpdl_right_gen_wrong": [
+      {
+        "K": 2,
+        "text": "how would i say i need directions if i were french",
+        "gold": "translate",
+        "gen_output": "- repeat"
+      },
+      {
+        "K": 2,
+        "text": "repeat what the weather will be like",
+        "gold": "transfer",
+        "gen_output": "- order checks"
+      },
+      {
+        "K": 4,
+        "text": "how would i say i must be going now if i were german",
+        "gold": "translate",
+        "gen_output": "- travel suggestion"
+      },
+      {
+        "K": 4,
+        "text": "how would i say i need directions if i were french",
+        "gold": "translate",
+        "gen_output": "- min payment\n- how busy\n- timer"
+      },
+      {
+        "K": 8,
+        "text": "how would i say i must be going now if i were german",
+        "gold": "translate",
+        "gen_output": "- payday"
+      },
+      {
+        "K": 8,
+        "text": "how would i say i need directions if i were french",
+        "gold": "translate",
+        "gen_output": "- tire change"
+      },
+      {
+        "K": 16,
+        "text": "how would i say i must be going now if i were german",
+        "gold": "translate",
+        "gen_output": "- German: Ich habe das Leben in Deutschland, which translates"
+      },
+      {
+        "K": 16,
+        "text": "how would i say i need directions if i were french",
+        "gold": "translate",
+        "gen_output": "- French\n- French\n- French\n- French\n- French\n-"
+      },
+      {
+        "K": 32,
+        "text": "how would i say i must be going now if i were german",
+        "gold": "translate",
+        "gen_output": "- calendar update"
+      },
+      {
+        "K": 32,
+        "text": "how would i say i need directions if i were french",
+        "gold": "translate",
+        "gen_output": "- report lost card"
+      }
+    ]
+  },
+  "banking77": {
+    "n_errors_seed11": 368,
+    "error_rate_seed11": 0.11948051948051948,
+    "mean_option_cosine_confused_pairs": 0.8719495534896851,
+    "mean_option_cosine_random_pairs": 0.849650502204895,
+    "top_confusions": [
+      {
+        "dataset": "banking77",
+        "gold": "fiat currency support",
+        "pred": "exchange via app",
+        "count": 5,
+        "option_text_cosine": 0.8763587474822998,
+        "token_jaccard": 0.0
+      },
+      {
+        "dataset": "banking77",
+        "gold": "top up failed",
+        "pred": "top up reverted",
+        "count": 5,
+        "option_text_cosine": 0.93984055519104,
+        "token_jaccard": 0.5
+      },
+      {
+        "dataset": "banking77",
+        "gold": "balance not updated after bank transfer",
+        "pred": "transfer timing",
+        "count": 5,
+        "option_text_cosine": 0.7456571459770203,
+        "token_jaccard": 0.14285714285714285
+      },
+      {
+        "dataset": "banking77",
+        "gold": "topping up by card",
+        "pred": "transfer into account",
+        "count": 4,
+        "option_text_cosine": 0.8185432553291321,
+        "token_jaccard": 0.0
+      },
+      {
+        "dataset": "banking77",
+        "gold": "compromised card",
+        "pred": "terminate account",
+        "count": 4,
+        "option_text_cosine": 0.9300522208213806,
+        "token_jaccard": 0.0
+      },
+      {
+        "dataset": "banking77",
+        "gold": "declined cash withdrawal",
+        "pred": "wrong amount of cash received",
+        "count": 4,
+        "option_text_cosine": 0.8649691343307495,
+        "token_jaccard": 0.14285714285714285
+      },
+      {
+        "dataset": "banking77",
+        "gold": "transfer fee charged",
+        "pred": "top up by bank transfer charge",
+        "count": 4,
+        "option_text_cosine": 0.7402365207672119,
+        "token_jaccard": 0.125
+      },
+      {
+        "dataset": "banking77",
+        "gold": "wrong exchange rate for cash withdrawal",
+        "pred": "card payment wrong exchange rate",
+        "count": 4,
+        "option_text_cosine": 0.8316742777824402,
+        "token_jaccard": 0.375
+      },
+      {
+        "dataset": "banking77",
+        "gold": "get disposable virtual card",
+        "pred": "getting virtual card",
+        "count": 4,
+        "option_text_cosine": 0.960049569606781,
+        "token_jaccard": 0.4
+      },
+      {
+        "dataset": "banking77",
+        "gold": "verify my identity",
+        "pred": "why verify identity",
+        "count": 4,
+        "option_text_cosine": 0.9468936324119568,
+        "token_jaccard": 0.5
+      },
+      {
+        "dataset": "banking77",
+        "gold": "card arrival",
+        "pred": "card delivery estimate",
+        "count": 3,
+        "option_text_cosine": 0.9713162183761597,
+        "token_jaccard": 0.25
+      },
+      {
+        "dataset": "banking77",
+        "gold": "extra charge on statement",
+        "pred": "card payment fee charged",
+        "count": 3,
+        "option_text_cosine": 0.9040939211845398,
+        "token_jaccard": 0.0
+      },
+      {
+        "dataset": "banking77",
+        "gold": "fiat currency support",
+        "pred": "country support",
+        "count": 3,
+        "option_text_cosine": 0.8915867209434509,
+        "token_jaccard": 0.25
+      },
+      {
+        "dataset": "banking77",
+        "gold": "card delivery estimate",
+        "pred": "card arrival",
+        "count": 3,
+        "option_text_cosine": 0.9713162183761597,
+        "token_jaccard": 0.25
+      },
+      {
+        "dataset": "banking77",
+        "gold": "automatic top up",
+        "pred": "top up limits",
+        "count": 3,
+        "option_text_cosine": 0.8881525993347168,
+        "token_jaccard": 0.5
+      }
+    ],
+    "hardest_labels": [
+      {
+        "dataset": "banking77",
+        "label": "compromised card",
+        "acc_mean_over_seeds": 0.6599999999999999,
+        "n": 40
+      },
+      {
+        "dataset": "banking77",
+        "label": "declined transfer",
+        "acc_mean_over_seeds": 0.67,
+        "n": 40
+      },
+      {
+        "dataset": "banking77",
+        "label": "balance not updated after bank transfer",
+        "acc_mean_over_seeds": 0.6950000000000001,
+        "n": 40
+      },
+      {
+        "dataset": "banking77",
+        "label": "top up failed",
+        "acc_mean_over_seeds": 0.7300000000000001,
+        "n": 40
+      },
+      {
+        "dataset": "banking77",
+        "label": "topping up by card",
+        "acc_mean_over_seeds": 0.7300000000000001,
+        "n": 40
+      },
+      {
+        "dataset": "banking77",
+        "label": "pending transfer",
+        "acc_mean_over_seeds": 0.75,
+        "n": 40
+      },
+      {
+        "dataset": "banking77",
+        "label": "transfer into account",
+        "acc_mean_over_seeds": 0.75,
+        "n": 40
+      },
+      {
+        "dataset": "banking77",
+        "label": "card payment not recognised",
+        "acc_mean_over_seeds": 0.775,
+        "n": 40
+      },
+      {
+        "dataset": "banking77",
+        "label": "fiat currency support",
+        "acc_mean_over_seeds": 0.775,
+        "n": 40
+      },
+      {
+        "dataset": "banking77",
+        "label": "card swallowed",
+        "acc_mean_over_seeds": 0.78,
+        "n": 40
+      }
+    ],
+    "llm_vs_bpdl": [
+      {
+        "K": 2,
+        "both_right": 100,
+        "bpdl_only": 100,
+        "gen_only": 0,
+        "both_wrong": 0,
+        "gen_unparseable": 30,
+        "gen_said_none": 0,
+        "gen_none_on_oos": 0,
+        "n_oos": 0
+      },
+      {
+        "K": 4,
+        "both_right": 46,
+        "bpdl_only": 150,
+        "gen_only": 0,
+        "both_wrong": 4,
+        "gen_unparseable": 27,
+        "gen_said_none": 0,
+        "gen_none_on_oos": 0,
+        "n_oos": 0
+      },
+      {
+        "K": 8,
+        "both_right": 32,
+        "bpdl_only": 160,
+        "gen_only": 0,
+        "both_wrong": 8,
+        "gen_unparseable": 22,
+        "gen_said_none": 0,
+        "gen_none_on_oos": 0,
+        "n_oos": 0
+      },
+      {
+        "K": 16,
+        "both_right": 16,
+        "bpdl_only": 171,
+        "gen_only": 0,
+        "both_wrong": 13,
+        "gen_unparseable": 80,
+        "gen_said_none": 0,
+        "gen_none_on_oos": 0,
+        "n_oos": 0
+      },
+      {
+        "K": 32,
+        "both_right": 9,
+        "bpdl_only": 169,
+        "gen_only": 0,
+        "both_wrong": 22,
+        "gen_unparseable": 76,
+        "gen_said_none": 0,
+        "gen_none_on_oos": 0,
+        "n_oos": 0
+      },
+      {
+        "K": 77,
+        "both_right": 4,
+        "bpdl_only": 168,
+        "gen_only": 0,
+        "both_wrong": 28,
+        "gen_unparseable": 164,
+        "gen_said_none": 0,
+        "gen_none_on_oos": 0,
+        "n_oos": 0
+      }
+    ],
+    "examples_gen_right_bpdl_wrong": [],
+    "examples_bpdl_right_gen_wrong": [
+      {
+        "K": 2,
+        "text": "I have been waiting longer than expected for my bank card, could you provide information on when it will arrive?",
+        "gold": "card arrival",
+        "gen_output": "- verify my identity"
+      },
+      {
+        "K": 2,
+        "text": "Does the card you sent have a way to track to it?",
+        "gold": "card arrival",
+        "gen_output": "The card you sent has a way to track to it."
+      },
+      {
+        "K": 4,
+        "text": "How long does a card delivery take?",
+        "gold": "card arrival",
+        "gen_output": "- extra charge on statement"
+      },
+      {
+        "K": 4,
+        "text": "I have been waiting longer than expected for my bank card, could you provide information on when it will arrive?",
+        "gold": "card arrival",
+        "gen_output": "- change pin"
+      },
+      {
+        "K": 8,
+        "text": "How long does a card delivery take?",
+        "gold": "card arrival",
+        "gen_output": "- declined cash withdrawal\n- card arrival\n- pin blocked\n- reverted"
+      },
+      {
+        "K": 8,
+        "text": "I have been waiting longer than expected for my bank card, could you provide information on when it will arrive?",
+        "gold": "card arrival",
+        "gen_output": "- verify my identity"
+      },
+      {
+        "K": 16,
+        "text": "How long does a card delivery take?",
+        "gold": "card arrival",
+        "gen_output": "A card delivery takes around 2-3 hours to process."
+      },
+      {
+        "K": 16,
+        "text": "I have been waiting longer than expected for my bank card, could you provide information on when it will arrive?",
+        "gold": "card arrival",
+        "gen_output": "- verify my identity\n- verify my identity\n- verify my identity\n-"
+      },
+      {
+        "K": 32,
+        "text": "I have been waiting longer than expected for my bank card, could you provide information on when it will arrive?",
+        "gold": "card arrival",
+        "gen_output": "I'm sorry for the confusion, but as a chatbot, I'm designed"
+      },
+      {
+        "K": 32,
+        "text": "How long should my new card take to arrive?",
+        "gold": "card arrival",
+        "gen_output": "The answer is \"2 hours\""
+      }
+    ]
+  },
+  "hwu64": {
+    "n_errors_seed11": 663,
+    "error_rate_seed11": 0.13326633165829146,
+    "mean_option_cosine_confused_pairs": 0.8720346093177795,
+    "mean_option_cosine_random_pairs": 0.7758421301841736,
+    "top_confusions": [
+      {
+        "dataset": "hwu64",
+        "gold": "general quirky",
+        "pred": "qa factoid",
+        "count": 18,
+        "option_text_cosine": 0.857568085193634,
+        "token_jaccard": 0.0
+      },
+      {
+        "dataset": "hwu64",
+        "gold": "qa factoid",
+        "pred": "general quirky",
+        "count": 14,
+        "option_text_cosine": 0.857568085193634,
+        "token_jaccard": 0.0
+      },
+      {
+        "dataset": "hwu64",
+        "gold": "calendar query",
+        "pred": "calendar set",
+        "count": 12,
+        "option_text_cosine": 0.9644105434417725,
+        "token_jaccard": 0.3333333333333333
+      },
+      {
+        "dataset": "hwu64",
+        "gold": "play radio",
+        "pred": "play music",
+        "count": 11,
+        "option_text_cosine": 0.9503019452095032,
+        "token_jaccard": 0.3333333333333333
+      },
+      {
+        "dataset": "hwu64",
+        "gold": "play podcasts",
+        "pred": "play music",
+        "count": 9,
+        "option_text_cosine": 0.9659008979797363,
+        "token_jaccard": 0.3333333333333333
+      },
+      {
+        "dataset": "hwu64",
+        "gold": "calendar query",
+        "pred": "general quirky",
+        "count": 9,
+        "option_text_cosine": 0.9195718169212341,
+        "token_jaccard": 0.0
+      },
+      {
+        "dataset": "hwu64",
+        "gold": "play music",
+        "pred": "play radio",
+        "count": 8,
+        "option_text_cosine": 0.9503019452095032,
+        "token_jaccard": 0.3333333333333333
+      },
+      {
+        "dataset": "hwu64",
+        "gold": "general quirky",
+        "pred": "qa definition",
+        "count": 8,
+        "option_text_cosine": 0.9299309849739075,
+        "token_jaccard": 0.0
+      },
+      {
+        "dataset": "hwu64",
+        "gold": "music likeness",
+        "pred": "play music",
+        "count": 8,
+        "option_text_cosine": 0.958593487739563,
+        "token_jaccard": 0.3333333333333333
+      },
+      {
+        "dataset": "hwu64",
+        "gold": "calendar remove",
+        "pred": "calendar set",
+        "count": 7,
+        "option_text_cosine": 0.901544988155365,
+        "token_jaccard": 0.3333333333333333
+      },
+      {
+        "dataset": "hwu64",
+        "gold": "general quirky",
+        "pred": "news query",
+        "count": 7,
+        "option_text_cosine": 0.919590175151825,
+        "token_jaccard": 0.0
+      },
+      {
+        "dataset": "hwu64",
+        "gold": "general quirky",
+        "pred": "weather query",
+        "count": 7,
+        "option_text_cosine": 0.9188661575317383,
+        "token_jaccard": 0.0
+      },
+      {
+        "dataset": "hwu64",
+        "gold": "recommendation events",
+        "pred": "calendar query",
+        "count": 7,
+        "option_text_cosine": 0.7171587944030762,
+        "token_jaccard": 0.0
+      },
+      {
+        "dataset": "hwu64",
+        "gold": "transport query",
+        "pred": "transport ticket",
+        "count": 7,
+        "option_text_cosine": 0.9251738786697388,
+        "token_jaccard": 0.3333333333333333
+      },
+      {
+        "dataset": "hwu64",
+        "gold": "news query",
+        "pred": "general quirky",
+        "count": 7,
+        "option_text_cosine": 0.919590175151825,
+        "token_jaccard": 0.0
+      }
+    ],
+    "hardest_labels": [
+      {
+        "dataset": "hwu64",
+        "label": "iot hue lighton",
+        "acc_mean_over_seeds": 0.42857142857142855,
+        "n": 7
+      },
+      {
+        "dataset": "hwu64",
+        "label": "general quirky",
+        "acc_mean_over_seeds": 0.5483253588516747,
+        "n": 209
+      },
+      {
+        "dataset": "hwu64",
+        "label": "audio volume down",
+        "acc_mean_over_seeds": 0.5866666666666667,
+        "n": 15
+      },
+      {
+        "dataset": "hwu64",
+        "label": "iot wemo on",
+        "acc_mean_over_seeds": 0.6266666666666667,
+        "n": 15
+      },
+      {
+        "dataset": "hwu64",
+        "label": "music settings",
+        "acc_mean_over_seeds": 0.6266666666666667,
+        "n": 15
+      },
+      {
+        "dataset": "hwu64",
+        "label": "music likeness",
+        "acc_mean_over_seeds": 0.661111111111111,
+        "n": 36
+      },
+      {
+        "dataset": "hwu64",
+        "label": "takeaway query",
+        "acc_mean_over_seeds": 0.6837209302325582,
+        "n": 43
+      },
+      {
+        "dataset": "hwu64",
+        "label": "play podcasts",
+        "acc_mean_over_seeds": 0.6985915492957747,
+        "n": 71
+      },
+      {
+        "dataset": "hwu64",
+        "label": "recommendation movies",
+        "acc_mean_over_seeds": 0.7047619047619048,
+        "n": 21
+      },
+      {
+        "dataset": "hwu64",
+        "label": "recommendation locations",
+        "acc_mean_over_seeds": 0.7137254901960784,
+        "n": 51
+      }
+    ]
+  },
+  "metatool": {
+    "n_errors_seed11": 886,
+    "error_rate_seed11": 0.2158343483556638,
+    "mean_option_cosine_confused_pairs": 0.36506718397140503,
+    "mean_option_cosine_random_pairs": 0.23498496413230896,
+    "top_confusions": [
+      {
+        "dataset": "metatool",
+        "gold": "TripAdviceTool",
+        "pred": "TripTool",
+        "count": 24,
+        "option_text_cosine": 0.7616599202156067,
+        "token_jaccard": 0.0
+      },
+      {
+        "dataset": "metatool",
+        "gold": "ResearchFinder",
+        "pred": "ResearchHelper",
+        "count": 17,
+        "option_text_cosine": 0.13279014825820923,
+        "token_jaccard": 0.0
+      },
+      {
+        "dataset": "metatool",
+        "gold": "ResearchHelper",
+        "pred": "ResearchFinder",
+        "count": 16,
+        "option_text_cosine": 0.13279014825820923,
+        "token_jaccard": 0.0
+      },
+      {
+        "dataset": "metatool",
+        "gold": "TripTool",
+        "pred": "TripAdviceTool",
+        "count": 13,
+        "option_text_cosine": 0.7616599202156067,
+        "token_jaccard": 0.0
+      },
+      {
+        "dataset": "metatool",
+        "gold": "create qr code",
+        "pred": "qreator",
+        "count": 10,
+        "option_text_cosine": 0.5315802693367004,
+        "token_jaccard": 0.0
+      },
+      {
+        "dataset": "metatool",
+        "gold": "HouseRentingTool",
+        "pred": "HousePurchasingTool",
+        "count": 9,
+        "option_text_cosine": 0.7938829064369202,
+        "token_jaccard": 0.0
+      },
+      {
+        "dataset": "metatool",
+        "gold": "HousePurchasingTool",
+        "pred": "HouseRentingTool",
+        "count": 8,
+        "option_text_cosine": 0.7938829064369202,
+        "token_jaccard": 0.0
+      },
+      {
+        "dataset": "metatool",
+        "gold": "ProductSearch",
+        "pred": "ShoppingAssistant",
+        "count": 7,
+        "option_text_cosine": 0.4668736755847931,
+        "token_jaccard": 0.0
+      },
+      {
+        "dataset": "metatool",
+        "gold": "SEOTool",
+        "pred": "website performance insights",
+        "count": 7,
+        "option_text_cosine": 0.2752726376056671,
+        "token_jaccard": 0.0
+      },
+      {
+        "dataset": "metatool",
+        "gold": "FinanceTool",
+        "pred": "ExchangeTool",
+        "count": 6,
+        "option_text_cosine": 0.28653764724731445,
+        "token_jaccard": 0.0
+      },
+      {
+        "dataset": "metatool",
+        "gold": "keywordexplorer",
+        "pred": "SEOTool",
+        "count": 6,
+        "option_text_cosine": 0.4988885819911957,
+        "token_jaccard": 0.0
+      },
+      {
+        "dataset": "metatool",
+        "gold": "ProductSearch",
+        "pred": "Review",
+        "count": 5,
+        "option_text_cosine": 0.37242591381073,
+        "token_jaccard": 0.0
+      },
+      {
+        "dataset": "metatool",
+        "gold": "StrologyTool",
+        "pred": "Horoscopes by Inner Self",
+        "count": 5,
+        "option_text_cosine": 0.21897271275520325,
+        "token_jaccard": 0.0
+      },
+      {
+        "dataset": "metatool",
+        "gold": "stellarexplorer",
+        "pred": "NASATool",
+        "count": 5,
+        "option_text_cosine": 0.6503924131393433,
+        "token_jaccard": 0.0
+      },
+      {
+        "dataset": "metatool",
+        "gold": "NASATool",
+        "pred": "stellarexplorer",
+        "count": 5,
+        "option_text_cosine": 0.6503924131393433,
+        "token_jaccard": 0.0
+      }
+    ],
+    "hardest_labels": [
+      {
+        "dataset": "metatool",
+        "label": "universal",
+        "acc_mean_over_seeds": 0.06666666666666667,
+        "n": 12
+      },
+      {
+        "dataset": "metatool",
+        "label": "rephrase",
+        "acc_mean_over_seeds": 0.08333333333333333,
+        "n": 12
+      },
+      {
+        "dataset": "metatool",
+        "label": "aiAgents",
+        "acc_mean_over_seeds": 0.12307692307692308,
+        "n": 13
+      },
+      {
+        "dataset": "metatool",
+        "label": "lsongai",
+        "acc_mean_over_seeds": 0.15,
+        "n": 12
+      },
+      {
+        "dataset": "metatool",
+        "label": "metaphor search api",
+        "acc_mean_over_seeds": 0.18333333333333335,
+        "n": 12
+      },
+      {
+        "dataset": "metatool",
+        "label": "jini",
+        "acc_mean_over_seeds": 0.20000000000000004,
+        "n": 12
+      },
+      {
+        "dataset": "metatool",
+        "label": "internetSearch",
+        "acc_mean_over_seeds": 0.21666666666666667,
+        "n": 12
+      },
+      {
+        "dataset": "metatool",
+        "label": "web requests",
+        "acc_mean_over_seeds": 0.21818181818181823,
+        "n": 11
+      },
+      {
+        "dataset": "metatool",
+        "label": "create qr code",
+        "acc_mean_over_seeds": 0.23333333333333336,
+        "n": 12
+      },
+      {
+        "dataset": "metatool",
+        "label": "ShoppingAssistant",
+        "acc_mean_over_seeds": 0.24444444444444446,
+        "n": 9
+      }
+    ]
+  }
+}

@@ -1,0 +1,10 @@
+Claim,Evidence,Status
+Thresholds fitted on small option sets fail on larger ones,"Pre-specified protocol (K_cal = 4), 4 datasets, 5 seeds, controls",Descriptive
+Thresholds fitted at the full set are safe at smaller K on traffic with few out-of-scope requests,"H1/H2 contrast, prior-matched pools","Confirmatory (H1, H2 not supported as stated)"
+Per-option thresholds then escalate many decisions the model had right,Coverage gap with seed-level CIs; reviewer analysis,Descriptive / exploratory
+Choice thresholds accept out-of-scope requests at small K,H1 on the OOS-heavy pool; open-intent replication; prior control,Confirmatory (OOS-heavy pool) / exploratory
+Choice thresholds fail with retrieved shortlists,Retrieved-shortlist control,Exploratory
+K-matched risk-controlled thresholds hold the target,LTT on an untouched calibration split,Exploratory
+K-matched cost-minimising thresholds are cheapest,Cost analysis with intervals and heterogeneous costs,Exploratory
+No rule survives a change in the out-of-scope rate,OOS-heavy pool; open-intent replication,Descriptive / exploratory
+Rules differ in what reviewers receive,Reviewer analysis (parametric; no participants),Exploratory (illustrative)

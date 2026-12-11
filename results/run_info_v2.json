@@ -1,0 +1,1 @@
+{"compute_hours": "about 2.5", "featurise_minutes": "about 40", "note": "wall-clock on 2 vCPU, two training processes in parallel (OMP_NUM_THREADS=1 each), 10 Dec 2026"}

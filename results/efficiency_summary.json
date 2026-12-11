@@ -1,0 +1,39 @@
+{
+  "backbone_params_total": 134515008,
+  "backbone_params_nonembedding": 106203456,
+  "bpdl_head_params": 1707266,
+  "encode_throughput_batch64_per_s": 63.699459785808024,
+  "bpdl_head_throughput": [
+    {
+      "K": 2,
+      "decisions_per_s_head_batch256": 57042.01077284673
+    },
+    {
+      "K": 4,
+      "decisions_per_s_head_batch256": 50811.47177497637
+    },
+    {
+      "K": 8,
+      "decisions_per_s_head_batch256": 25514.925583641783
+    },
+    {
+      "K": 16,
+      "decisions_per_s_head_batch256": 22084.136938554046
+    },
+    {
+      "K": 32,
+      "decisions_per_s_head_batch256": 12967.498147818696
+    },
+    {
+      "K": 64,
+      "decisions_per_s_head_batch256": 5332.961396311128
+    },
+    {
+      "K": 150,
+      "decisions_per_s_head_batch256": 1494.693953238947
+    }
+  ],
+  "peak_rss_mb": 1854.51171875,
+  "torch_threads": 2,
+  "energy": "not measured (no powercap interface on this VM)"
+}
