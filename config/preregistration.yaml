@@ -1,0 +1,58 @@
+# NOTE (added December 2026, during revision): this file was written on 2026-09-28 and kept in the project
+# repository. It was NOT lodged with an independent registry, so its timing cannot be verified independently.
+# The manuscript therefore calls it a "pre-specified protocol", not a pre-registration. The content below is unchanged.
+# Pre-registration of hypotheses, metrics, seeds and protocol.
+# Written 2026-09-28, BEFORE any full experiment was run (only data loading and a backbone
+# speed test had been executed). Later deviations are listed in DEVIATIONS.md.
+
+seeds_training: [11, 22, 33, 44, 55]        # fixed a priori; all five are always reported
+seed_eval_option_sampling: 12345
+seed_data_splits: 0
+
+datasets:
+  clinc150: {role: "main; the only dataset with out-of-scope (OOS) inputs", K_grid: [2, 4, 8, 16, 32, 64, 150]}
+  banking77: {role: "in-domain + zero-shot target", K_grid: [2, 4, 8, 16, 32, 77]}
+  hwu64:    {role: "in-domain + zero-shot target", K_grid: [2, 4, 8, 16, 32, 65]}
+
+option_set_protocol: >
+  For each test item and each K, the option set = gold option + (K-1) distractors sampled
+  uniformly without replacement from the other labels ("random" regime). OOS items get K
+  uniformly sampled options (none correct). A "hard" regime uses the K-1 labels whose
+  option-text embeddings are most similar to the gold option. Sampling depends only on
+  (seed, item index, K) and is shared by all methods.
+
+decision_rule: >
+  Select argmax over the option set; accept if the acceptance score >= tau, else escalate.
+  An accepted decision is an error if the option is wrong or the input is OOS.
+  selective risk = errors among accepted / accepted; coverage = accepted / all.
+
+threshold_transfer_protocol: >
+  tau is fitted on the validation split at K_cal to give the largest coverage with validation
+  selective risk <= epsilon (epsilon in {0.05, 0.10}); the fitted tau is then applied unchanged
+  at every test K. Primary K_cal = full label set; secondary K_cal = 4.
+
+hypotheses:
+  H1: >
+    (Primary) On CLINC150, thresholds on Choice-normalised confidence (softmax over the option
+    set, with or without a single temperature) fitted at K_cal = full set do NOT hold the risk
+    target at small K (realised risk > 2*epsilon at K=2), whereas thresholds on the per-option
+    Noul probability of the BPDL do (realised risk <= 2*epsilon at every K).
+  H2: The same qualitative contrast holds on BANKING77 and HWU64 (no OOS), with smaller magnitude.
+  H3: K-randomised episodic training improves the K-robustness of accuracy and calibration (ECE) versus full-set training.
+  H4: >
+    With the same backbone, the BPDL gets higher accuracy than open-ended generation and
+    likelihood scoring at every K, and its per-decision latency grows more slowly with K than
+    generation latency.
+  H5: >
+    Option-text conditioning allows transfer to unseen option sets (held-out CLINC intents,
+    BANKING77, HWU64) with accuracy above the cosine-prototype baseline.
+
+metrics: [accuracy_in_scope, macro_f1, ECE_15bins_top_label, brier_top_label, AURC, selective_risk, coverage, oos_auroc, oos_fpr_at_accept, latency_ms, throughput, params, flops_estimate, peak_memory]
+
+statistics: >
+  Unit of analysis: test item for paired comparisons within a seed (McNemar exact test, paired
+  bootstrap with 2000 resamples); seed for across-seed summaries (mean, sd, t-based 95% CI);
+  Wilcoxon signed-rank across the (seed x K) grid for H1 contrasts; Holm correction within each
+  family of comparisons. Effect sizes: accuracy difference with CI; Cliff's delta where relevant.
+
+bpdl_hyperparameters: {d: 256, hidden: 512, scorer_hidden: 256, dropout: 0.1, lr: 1.0e-3, weight_decay: 1.0e-4, batch: 128, max_epochs: 30, patience: 5, lambda_noul: 1.0, K_train: "log-uniform integer in [2, N]"}

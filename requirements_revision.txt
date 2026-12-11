@@ -1,0 +1,13 @@
+# Environment of the revised analysis (Python 3.13, CPU)
+accelerate==1.15.0
+gguf==0.19.0
+matplotlib==3.10.9
+numpy==2.3.5
+pandas==3.0.2
+pytest==9.1.1
+scikit-learn==1.8.0
+scipy==1.17.1
+statsmodels==0.15.0
+tabulate==0.10.0
+torch==2.15.0
+transformers==5.17.0
